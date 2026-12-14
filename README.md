@@ -3,7 +3,7 @@
 <p align="center"><strong>Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding</strong></p>
 
 <p align="center">
-  <a href="https://square596.github.io/Evo-MAPF/"><img src="https://img.shields.io/badge/Project%20Page-5B25BD" alt="Project Page"></a>
+  <a href="https://cognitiveaisystems.github.io/Evo-MAPF/"><img src="https://img.shields.io/badge/Project%20Page-5B25BD" alt="Project Page"></a>
   <a href="https://huggingface.co/datasets/Square596/Evo-MAPF"><img src="https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?logo=huggingface&amp;logoColor=FFD21E" alt="Hugging Face Dataset"></a>
   <a href="weights/evomapf.pt"><img src="https://img.shields.io/badge/Weights-EE4C2C?logo=pytorch&amp;logoColor=white" alt="Weights"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-007ec6" alt="MIT license"></a>
