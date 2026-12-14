@@ -1,0 +1,70 @@
+{
+  "code": "import numpy as np\n\nfrom map_generator_tools import (\n    UnionFind,\n    create_grid,\n    ensure_connectivity,\n    grid_to_string,\n)\n\n\ndef entrypoint():\n    \"\"\"\n    Returns a maze-with-loops corridor generator tuned to widen the\n    adversarial gap. Builds a Kruskal spanning-tree maze of single-cell\n    corridors (forcing single-file traffic and head-on conflicts that\n    LC-MAPF handles poorly), then adds a modest fraction of extra loop\n    edges so LaCAM keeps cheap alternate routes and the map stays\n    well-connected (connectivity_score ~1.0, LaCAM CSR high). A handful\n    of small open plazas act as passing bays / merge points that create\n    priority conflicts. This keeps the oracle cheap while stressing the\n    learner, targeting the 0.3 adversarial gap gate.\n    \"\"\"\n\n    def generate_map(\n        seed: int,\n        width: int = 19,\n        height: int = 19,\n    ) -> str:\n        rng = np.random.default_rng(seed)\n\n        # All walls, single-cell corridors on odd grid.\n        grid = create_grid(height, width)\n\n        maze_cols = (width - 1) // 2\n        maze_rows = (height - 1) // 2\n        if maze_cols < 2:\n            maze_cols = 2\n        if maze_rows < 2:\n            maze_rows = 2\n\n        cell_centers = {}\n        for mr in range(maze_rows):\n            for mc in range(maze_cols):\n                cy = 1 + mr * 2\n                cx = 1 + mc * 2\n                cell_centers[(mr, mc)] = (cy, cx)\n                if 0 <= cy < height and 0 <= cx < width:\n                    grid[cy, cx] = 0\n\n        edges = []\n        for mr in range(maze_rows):\n            for mc in range(maze_cols):\n                if mc + 1 < maze_cols:\n                    edges.append(((mr, mc), (mr, mc + 1)))\n                if mr + 1 < maze_rows:\n                    edges.append(((mr, mc), (mr + 1, mc)))\n        rng.shuffle(edges)\n\n        cell_index = {\n            (mr, mc): mr * maze_cols + mc\n            for mr in range(maze_rows)\n            for mc in range(maze_cols)\n        }\n        uf = UnionFind(maze_rows * maze_cols)\n\n        tree_edges = []\n        non_tree_edges = []\n        for e in edges:\n            if uf.union(cell_index[e[0]], cell_index[e[1]]):\n                tree_edges.append(e)\n            else:\n                non_tree_edges.append(e)\n\n        def carve(e):\n            (r1, c1), (r2, c2) = e\n            cy1, cx1 = cell_centers[(r1, c1)]\n            cy2, cx2 = cell_centers[(r2, c2)]\n            wy, wx = (cy1 + cy2) // 2, (cx1 + cx2) // 2\n            if 0 <= wy < height and 0 <= wx < width:\n                grid[wy, wx] = 0\n\n        for e in tree_edges:\n            carve(e)\n\n        # Add ~15% loops: alternate routes keep LaCAM cheap and improve\n        # connectivity, while merge points create priority conflicts.\n        num_loops = max(1, int(len(non_tree_edges) * 0.15))\n        if non_tree_edges:\n            idxs = rng.choice(\n                len(non_tree_edges),\n                size=min(num_loops, len(non_tree_edges)),\n                replace=False,\n            )\n            for i in idxs:\n                carve(non_tree_edges[i])\n\n        # A few small open plazas as passing bays / merge chambers.\n        num_plazas = 1 + int(rng.integers(0, 2))\n        for _ in range(num_plazas):\n            pw = 2 + int(rng.integers(0, 2))\n            ph = 2 + int(rng.integers(0, 2))\n            px = int(rng.integers(1, max(2, width - pw)))\n            py = int(rng.integers(1, max(2, height - ph)))\n            for dy in range(ph):\n                for dx in range(pw):\n                    y, x = py + dy, px + dx\n                    if 0 <= y < height and 0 <= x < width:\n                        grid[y, x] = 0\n\n        ensure_connectivity(grid, rng)\n\n        return grid_to_string(grid)\n\n    return generate_map\n",
+  "parentDiff": "--- program-13.py\n+++ program-30.py\n@@ -1,37 +1,114 @@\n import numpy as np\n+\n+from map_generator_tools import (\n+    UnionFind,\n+    create_grid,\n+    ensure_connectivity,\n+    grid_to_string,\n+)\n \n \n def entrypoint():\n     \"\"\"\n-    Returns a random map generator function.\n+    Returns a maze-with-loops corridor generator tuned to widen the\n+    adversarial gap. Builds a Kruskal spanning-tree maze of single-cell\n+    corridors (forcing single-file traffic and head-on conflicts that\n+    LC-MAPF handles poorly), then adds a modest fraction of extra loop\n+    edges so LaCAM keeps cheap alternate routes and the map stays\n+    well-connected (connectivity_score ~1.0, LaCAM CSR high). A handful\n+    of small open plazas act as passing bays / merge points that create\n+    priority conflicts. This keeps the oracle cheap while stressing the\n+    learner, targeting the 0.3 adversarial gap gate.\n     \"\"\"\n-    # Full implementation from pogema-toolbox/pogema_toolbox/generators/random_generator.py\n-    def generate_map(seed: int, width: int = 19, height: int = 19, obstacle_density: float = 0.2) -> str:\n-        \"\"\"\n-        Generate a random map with obstacles placed randomly.\n \n-        Args:\n-            seed: Random seed for reproducibility\n-            width: Map width\n-            height: Map height\n-            obstacle_density: Fraction of cells that are obstacles (0.0 to 1.0)\n+    def generate_map(\n+        seed: int,\n+        width: int = 19,\n+        height: int = 19,\n+    ) -> str:\n+        rng = np.random.default_rng(seed)\n \n-        Returns:\n-            Map string with '.' (free) and '#' (obstacle)\n-        \"\"\"\n-        rng = np.random.default_rng(seed)\n-        map_data = [['.' for _ in range(width)] for _ in range(height)]\n-        total_tiles = width * height\n-        total_obstacles = int(total_tiles * obstacle_density)\n+        # All walls, single-cell corridors on odd grid.\n+        grid = create_grid(height, width)\n \n-        obstacles_placed = 0\n-        while obstacles_placed < total_obstacles:\n-            x = rng.integers(0, width)\n-            y = rng.integers(0, height)\n-            if map_data[y][x] == '.':\n-                map_data[y][x] = '#'\n-                obstacles_placed += 1\n+        maze_cols = (width - 1) // 2\n+        maze_rows = (height - 1) // 2\n+        if maze_cols < 2:\n+            maze_cols = 2\n+        if maze_rows < 2:\n+            maze_rows = 2\n \n-        return '\\n'.join(''.join(row) for row in map_data)\n+        cell_centers = {}\n+        for mr in range(maze_rows):\n+            for mc in range(maze_cols):\n+                cy = 1 + mr * 2\n+                cx = 1 + mc * 2\n+                cell_centers[(mr, mc)] = (cy, cx)\n+                if 0 <= cy < height and 0 <= cx < width:\n+                    grid[cy, cx] = 0\n+\n+        edges = []\n+        for mr in range(maze_rows):\n+            for mc in range(maze_cols):\n+                if mc + 1 < maze_cols:\n+                    edges.append(((mr, mc), (mr, mc + 1)))\n+                if mr + 1 < maze_rows:\n+                    edges.append(((mr, mc), (mr + 1, mc)))\n+        rng.shuffle(edges)\n+\n+        cell_index = {\n+            (mr, mc): mr * maze_cols + mc\n+            for mr in range(maze_rows)\n+            for mc in range(maze_cols)\n+        }\n+        uf = UnionFind(maze_rows * maze_cols)\n+\n+        tree_edges = []\n+        non_tree_edges = []\n+        for e in edges:\n+            if uf.union(cell_index[e[0]], cell_index[e[1]]):\n+                tree_edges.append(e)\n+            else:\n+                non_tree_edges.append(e)\n+\n+        def carve(e):\n+            (r1, c1), (r2, c2) = e\n+            cy1, cx1 = cell_centers[(r1, c1)]\n+            cy2, cx2 = cell_centers[(r2, c2)]\n+            wy, wx = (cy1 + cy2) // 2, (cx1 + cx2) // 2\n+            if 0 <= wy < height and 0 <= wx < width:\n+                grid[wy, wx] = 0\n+\n+        for e in tree_edges:\n+            carve(e)\n+\n+        # Add ~15% loops: alternate routes keep LaCAM cheap and improve\n+        # connectivity, while merge points create priority conflicts.\n+        num_loops = max(1, int(len(non_tree_edges) * 0.15))\n+        if non_tree_edges:\n+            idxs = rng.choice(\n+                len(non_tree_edges),\n+                size=min(num_loops, len(non_tree_edges)),\n+                replace=False,\n+            )\n+            for i in idxs:\n+                carve(non_tree_edges[i])\n+\n+        # A few small open plazas as passing bays / merge chambers.\n+        num_plazas = 1 + int(rng.integers(0, 2))\n+        for _ in range(num_plazas):\n+            pw = 2 + int(rng.integers(0, 2))\n+            ph = 2 + int(rng.integers(0, 2))\n+            px = int(rng.integers(1, max(2, width - pw)))\n+            py = int(rng.integers(1, max(2, height - ph)))\n+            for dy in range(ph):\n+                for dx in range(pw):\n+                    y, x = py + dy, px + dx\n+                    if 0 <= y < height and 0 <= x < width:\n+                        grid[y, x] = 0\n+\n+        ensure_connectivity(grid, rng)\n+\n+        return grid_to_string(grid)\n \n     return generate_map\n",
+  "reflections": {
+    "agent_outputs": {
+      "lineage_insights": {
+        "insights": [
+          {
+            "description": "(@@ -1,37 +1,114 @@) Replaced random obstacle scatter with a Kruskal spanning-tree maze of single-cell corridors, forcing single-file head-on conflicts LC-MAPF handles poorly; adversarial_gap jumped 0.058\u21920.255, clearing the coordination-stress design intent.",
+            "strategy": "exploration"
+          },
+          {
+            "description": "(@@ +... loops @@) Added ~15% non-tree loop edges giving LaCAM cheap alternate routes while keeping single-file bottlenecks; balanced solvability (LaCAM CSR stayed 1.0) against learner difficulty\u2014lesson: inject controlled redundancy to preserve oracle solvability under stress.",
+            "strategy": "refinement"
+          },
+          {
+            "description": "(@@ + ensure_connectivity(grid, rng) @@) Called ensure_connectivity to merge components; connectivity_score 0.11\u21921.00 vs parent's random scatter fragmentation. Lesson: structured generators must explicitly guarantee one large connected component, not rely on density luck.",
+            "strategy": "imitation"
+          },
+          {
+            "description": "(@@ + plazas @@) Added 1-2 seed-varied open plazas as passing bays/merge chambers creating priority conflicts; adds topological diversity across seeds rather than uniform noise, supporting the 'seed-dependent topology' guidance for richer training signal.",
+            "strategy": "generalization"
+          },
+          {
+            "description": "(@@ -obstacle_density @@) Removed the uniform-density random placement that produced disconnected clutter and negligible adversarial gap (0.058); eliminating structureless noise unlocked the tiered fitness gain (+98.3), confirming random scatter is a dead-end template.",
+            "strategy": "avoidance"
+          }
+        ]
+      },
+      "llm_insights": {
+        "insights": [
+          {
+            "insight": "num_loops=15% of non_tree_edges gives LaCAM too many cheap alternates: lacam_csr=1.0 while lc_mapf_csr=0.995, so success gap is tiny and gap=0.255<0.3 gate. Mutation should REDUCE loop fraction to ~5% to tighten corridors and force more head-on conflicts LC-MAPF fails.",
+            "severity": "high",
+            "tag": "harmful",
+            "type": "loop_fraction"
+          },
+          {
+            "insight": "num_plazas=1-2 small 2-3 cell open plazas (lines ~100-113) act as passing bays that RELIEVE congestion, helping LC-MAPF nearly match LaCAM (soc 1483 vs 1187). Mutation should REMOVE plazas or convert them into deliberate bottleneck junctions to widen the adversarial gap.",
+            "severity": "medium",
+            "tag": "harmful",
+            "type": "plaza_count"
+          },
+          {
+            "insight": "Single-cell corridors on odd grid are good for congestion, but the 15% loops + plazas leave SoC excess only ~296 (1483 vs 1187), keeping gap just below 0.3. Mutation should ADD longer dead-end spurs or forced merge chambers where multiple corridors converge to a single door.",
+            "severity": "medium",
+            "tag": "fragile",
+            "type": "corridor_width"
+          },
+          {
+            "insight": "Default width=height=19 gives small maze (9x9 cells); evaluator uses square W\u00d7H so agent density and conflict frequency depend on size. Larger mazes with same corridor width scale up head-on conflicts. Mutation should test whether tighter, larger topologies push gap past 0.3.",
+            "severity": "medium",
+            "tag": "rigid",
+            "type": "map_size"
+          },
+          {
+            "insight": "gap_passed=0, adversarial_gap_before=0.2549 just misses 0.3 gate so finetuning skipped (fitness=-2872 Tier2). LaCAM and LC-MAPF nearly tie on CSR/ISR (both ~1.0). Mutation should introduce structural asymmetry (uneven corridor lengths, priority-forcing narrow T/cross junctions) to degrade LC-MAPF CSR below LaCAM.",
+            "severity": "high",
+            "tag": "harmful",
+            "type": "gap_gate_failure"
+          }
+        ]
+      }
+    },
+    "iteration": 179,
+    "lc_mapf_code_id": "50a77960-26_07_12-14_20_26",
+    "parent_id": "24ebec19-27ad-464c-af12-4251c065c6c9",
+    "program_id": "fab10c94-7671-4285-bbd5-dbb327e05118"
+  }
+}

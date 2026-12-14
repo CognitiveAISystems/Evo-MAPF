@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 23 16" role="img" aria-labelledby="title">
+<title id="title">Dense Warehouse obstacle map</title>
+<rect width="23" height="16" rx="0.8" fill="#F8FBFC"/>
+<rect x="3.06" y="1.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="12.06" y="1.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="3.06" y="2.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="12.06" y="2.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="3.06" y="4.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="12.06" y="4.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="3.06" y="5.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="12.06" y="5.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="3.06" y="7.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="12.06" y="7.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="3.06" y="8.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="12.06" y="8.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="3.06" y="10.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="12.06" y="10.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="3.06" y="11.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="12.06" y="11.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="3.06" y="13.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="12.06" y="13.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="3.06" y="14.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="12.06" y="14.06" width="7.88" height="0.88" rx="0.12" fill="#8FA4AD"/>
+<rect x="0.06" y="0.06" width="22.88" height="15.88" rx="0.72" fill="none" stroke="#C2CDD1" stroke-width="0.12"/>
+</svg>
