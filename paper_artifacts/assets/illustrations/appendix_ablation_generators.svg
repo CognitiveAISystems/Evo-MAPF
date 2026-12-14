@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="207.608461pt" height="211.12pt" viewBox="0 0 207.608461 211.12" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 211.12
+L 207.608461 211.12
+L 207.608461 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 0.72 102.23189
+L 92.38789 102.23189
+L 92.38789 10.564
+L 0.72 10.564
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pef17580ac0)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAH8AAACACAYAAAAiebbfAAAC4UlEQVR4nO3dMVLDMBBGYcLkKJQq00DB4Wm4gO4TWsYFGqFdSfZ7XwtJnPyzXlm27Nvb4+P5IqTX1RugdQwfzPDBDB/M8MEMH8zwwQwfzPDBDB/M8MEMH8zwwQwfzPDB7q1/qN9fqRtQ3j+nfl62cvg+R5nfr/XZR1Y+mOGDGT5Ys+efrYf29r3onhzZ07PHD1Y+mOGDGT7Y/WzH6a337x0D1Mb/j/699XkrWflghg9m+GDdPb/V06LHADv1yNmi5zCOrHwwwwczfLDwuf2r9egS3GdHPjt6DGDlgxk+mOGD3aN7enafylY7v1+vnb6/lQ9m+GCGD7b8Gr6rzQuciZUPZvhghg92+bn93bZn5pxCi5UPZvhghg+Wfpzfe81fr+y1emXwOv6d10BY+WCGD2b4YLfWM3Yye9x/7L4WrnSMOaLXFfay8sEMH8zwwcKP86Pno0fX4/eOAcrg6yO3x+N8pXG3D2b4YOH35Ok12lNH368MnnuInMtv/T16DGDlgxk+mOGDDff8s63F2+lcQPUaPq3ibh/M8MGaPT+7h599PX+vv77P7PGHlQ9m+GCGD5b+XL3Vrz+afQ1i2fi5gVY+mOGDGT5Y+vn87LVu0ffFqxv15GxWPpjhgxk+WPr6/NEe2urJu/fomrh9o+dBrHwwwwczfLDp997t7UvRY4ZedXBeYud5BCsfzPDBDB8s/Lr93USfS6gT71Hk+nylcbcPZvhgy6/b310J7ukjv6f34VMYd/tghg92+efqZd/v/8xjJCsfzPDBDB8sfa0e/XqAnX9bKx/M8MEMH2z5c/WinzOTfW+7knj+3ufqaRp3+2CGDzZ9bj/62Db6nj+lc0wQeX6+9d7eb19h3O2DGT7Y9OfqRR9nZz+Dp2VknmL1uX8rH8zwwQwf7H61c9RnusdP9Xy+VnG3D2b4YNuv1VvdF6Ot/j1/s/LBDB/M8MFub4+P5+qN0BpWPpjhgxn+C9cPY94tULnN7C4AAAAASUVORK5CYII=" id="image77594ad354" transform="scale(1 -1) translate(0 -92.16)" x="0.72" y="-10.24" width="91.44" height="92.16"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_3">
+    <path d="M 0.72 102.23189
+L 0.72 10.564
+" style="fill: none; stroke: #00a6b8; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 92.38789 102.23189
+L 92.38789 10.564
+" style="fill: none; stroke: #00a6b8; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 0.72 102.23189
+L 92.38789 102.23189
+" style="fill: none; stroke: #00a6b8; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 0.72 10.564
+L 92.38789 10.564
+" style="fill: none; stroke: #00a6b8; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <!-- Generator A -->
+    <g style="fill: #24343a" transform="translate(22.793945 8.064) scale(0.072 -0.072)">
+     <defs>
+      <path id="JetBrainsMono-Bold-39" d="M 1946 -64
+Q 1491 -64 1158 105
+Q 826 275 643 585
+Q 461 896 461 1318
+L 461 3354
+Q 461 3776 643 4086
+Q 826 4397 1158 4566
+Q 1491 4736 1946 4736
+Q 2394 4736 2726 4566
+Q 3059 4397 3244 4086
+Q 3430 3776 3430 3354
+L 2624 3354
+Q 2624 3680 2448 3856
+Q 2272 4032 1946 4032
+Q 1619 4032 1440 3859
+Q 1261 3686 1261 3360
+L 1261 1318
+Q 1261 992 1440 813
+Q 1619 634 1946 634
+Q 2272 634 2448 813
+Q 2624 992 2624 1318
+L 2624 1837
+L 1830 1837
+L 1830 2528
+L 3430 2528
+L 3430 1318
+Q 3430 896 3244 585
+Q 3059 275 2726 105
+Q 2394 -64 1946 -64
+z
+" transform="scale(0.015625)"/>
+      <path id="JetBrainsMono-Bold-e1" d="M 1926 -64
+Q 1478 -64 1145 109
+Q 813 282 630 598
+Q 448 915 448 1344
+L 448 2176
+Q 448 2605 630 2921
+Q 813 3238 1145 3411
+Q 1478 3584 1926 3584
+Q 2368 3584 2697 3411
+Q 3027 3238 3209 2928
+Q 3392 2618 3392 2202
+L 3392 1562
+L 1216 1562
+L 1216 1318
+Q 1216 960 1401 777
+Q 1587 595 1926 595
+Q 2176 595 2352 681
+Q 2528 768 2560 934
+L 3354 934
+Q 3270 480 2880 208
+Q 2490 -64 1926 -64
+z
+M 1216 2202
+L 1216 2080
+L 2624 2086
+L 2624 2208
+Q 2624 2573 2445 2771
+Q 2266 2970 1926 2970
+Q 1574 2970 1395 2768
+Q 1216 2566 1216 2202
+z
+" transform="scale(0.015625)"/>
+      <path id="JetBrainsMono-Bold-11b" d="M 493 0
+L 493 3520
+L 1274 3520
+L 1274 2861
+Q 1338 3194 1587 3389
+Q 1837 3584 2221 3584
+Q 2739 3584 3049 3238
+Q 3360 2893 3360 2310
+L 3360 0
+L 2560 0
+L 2560 2214
+Q 2560 2541 2390 2717
+Q 2221 2893 1933 2893
+Q 1632 2893 1462 2713
+Q 1293 2534 1293 2202
+L 1293 0
+L 493 0
+z
+" transform="scale(0.015625)"/>
+      <path id="JetBrainsMono-Bold-140" d="M 621 0
+L 621 3520
+L 1402 3520
+L 1402 2835
+Q 1466 3181 1718 3382
+Q 1971 3584 2374 3584
+Q 2912 3584 3213 3238
+Q 3514 2893 3514 2272
+L 3514 1939
+L 2714 1939
+L 2714 2234
+Q 2714 2554 2547 2723
+Q 2381 2893 2074 2893
+Q 1754 2893 1587 2701
+Q 1421 2509 1421 2157
+L 1421 0
+L 621 0
+z
+" transform="scale(0.015625)"/>
+      <path id="JetBrainsMono-Bold-bd" d="M 1530 -64
+Q 992 -64 681 240
+Q 371 544 371 1037
+Q 371 1549 723 1853
+Q 1075 2157 1690 2157
+L 2547 2157
+L 2547 2406
+Q 2547 2938 1926 2938
+Q 1645 2938 1478 2829
+Q 1312 2720 1293 2522
+L 525 2522
+Q 550 2995 924 3289
+Q 1299 3584 1933 3584
+Q 2605 3584 2976 3270
+Q 3347 2957 3347 2387
+L 3347 0
+L 2566 0
+L 2566 659
+Q 2522 320 2246 128
+Q 1971 -64 1530 -64
+z
+M 1786 589
+Q 2138 589 2342 761
+Q 2547 934 2547 1222
+L 2547 1638
+L 1728 1638
+Q 1466 1638 1312 1491
+Q 1158 1344 1158 1114
+Q 1158 877 1321 733
+Q 1485 589 1786 589
+z
+" transform="scale(0.015625)"/>
+      <path id="JetBrainsMono-Bold-14c" d="M 2272 0
+Q 1779 0 1488 285
+Q 1197 570 1197 1056
+L 1197 2797
+L 224 2797
+L 224 3520
+L 1197 3520
+L 1197 4512
+L 2003 4512
+L 2003 3520
+L 3405 3520
+L 3405 2797
+L 2003 2797
+L 2003 1075
+Q 2003 922 2089 822
+Q 2176 723 2330 723
+L 3373 723
+L 3373 0
+L 2272 0
+z
+" transform="scale(0.015625)"/>
+      <path id="JetBrainsMono-Bold-122" d="M 1920 -58
+Q 1242 -58 845 323
+Q 448 704 448 1350
+L 448 2170
+Q 448 2822 845 3200
+Q 1242 3578 1920 3578
+Q 2598 3578 2995 3200
+Q 3392 2822 3392 2170
+L 3392 1350
+Q 3392 704 2995 323
+Q 2598 -58 1920 -58
+z
+M 1920 640
+Q 2240 640 2416 816
+Q 2592 992 2592 1325
+L 2592 2195
+Q 2592 2528 2416 2704
+Q 2240 2880 1920 2880
+Q 1600 2880 1424 2704
+Q 1248 2528 1248 2195
+L 1248 1325
+Q 1248 992 1424 816
+Q 1600 640 1920 640
+z
+" transform="scale(0.015625)"/>
+      <path id="JetBrainsMono-Bold-3be" transform="scale(0.015625)"/>
+      <path id="JetBrainsMono-Bold-1" d="M 224 0
+L 1402 4672
+L 2432 4672
+L 3616 0
+L 2797 0
+L 2541 1133
+L 1299 1133
+L 1043 0
+L 224 0
+z
+M 1446 1786
+L 2394 1786
+L 2112 3040
+Q 2042 3354 1990 3606
+Q 1939 3859 1920 3974
+Q 1901 3859 1849 3606
+Q 1798 3354 1728 3046
+L 1446 1786
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#JetBrainsMono-Bold-39"/>
+     <use xlink:href="#JetBrainsMono-Bold-e1" transform="translate(60 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-11b" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-e1" transform="translate(180 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-140" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-bd" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-14c" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-122" transform="translate(420 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-140" transform="translate(480 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-3be" transform="translate(540 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-1" transform="translate(600 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 115.220571 102.23189
+L 206.888461 102.23189
+L 206.888461 10.564
+L 115.220571 10.564
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pf957d96f29)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAH8AAACACAYAAAAiebbfAAACuklEQVR4nO3dMY7bMBBGYTnQUVKyTLMp9vDb5AK6T9J6XYQYcEQO/d7XLRDIin+MhxIp6vHz1++/h5B+rD4BrWP4YIYPZvhghg9m+GCGD2b4YIYPZvhghg92HsVcf76+/d0+Po9KruLnF2Hlgxk+mOGDnaM9b9TOPTPD8/c5+7uw8sEMH8zwwcI9v9eX7r4OrjbmuJLPZyYrH8zwwQwfrNy9/d16dHs5n96Yp9IYwcoHM3wwwwfbruf3RHvq1fn3d99vXzm3YeWDGT6Y4YM9es/nz74uXn280Z488zp+dLxg5YMZPpjhgw3P54/O32cfr3f81T27FVqzaOWDGT6Y4YOlr9uP9szVawLJrHwwwwczfLDl1/nR4yuPlQ9m+GCGDxaez7cnH2W/j+h4y8oHM3wwwwc7qz07Nzr/fvf5XMlzFytZ+WCGD2b4YG/3rN7dWuEeHmXlgxk+mOGD2fMHRdc0/u++gXvvahp/9sEMH+zcuUdW0ILnFzn/u59ZsPLBDB/M8MGm9/zsvrXbvfZWaAxj5YMZPpjhg53V1+hFj19tjNAKj0msfDDDBzN8MMMHM3wwwwczfLDt1/DNvo6+Bt/hM3K+2e8msPLBDB/M8MGmv2On+n74r+7eLyDy/3ENn9L4sw9m+GDdnh8VXXdfbb3AVWgfPdft6zb+7IMZPtjt9/az38kz+nnRdfMt2Id3eieQlQ9m+GCGD7b9vf2dr+tXv2PQygczfDDDB0t/Vm+3PXV2H7OMsPLBDB/M8MHC9/bfvWdfwXv9mXMb7r2rafzZBzN8sPT36r32uNG9drNFP68Nnk/l+X4rH8zwwQwfLH0NX+U1axXWGL5y710t4c8+mOGDLd+TZ/VcQVu8p8/z52fPK/RY+WCGD2b4YOnP56vOnjs9Vj6Y4YMZPpg9H8zKBzN8MMM/uP4BSLsLAF8cENcAAAAASUVORK5CYII=" id="image07ba0d72e7" transform="scale(1 -1) translate(0 -92.16)" x="115.2" y="-10.24" width="91.44" height="92.16"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4"/>
+   <g id="patch_8">
+    <path d="M 115.220571 102.23189
+L 115.220571 10.564
+" style="fill: none; stroke: #277eb6; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 206.888461 102.23189
+L 206.888461 10.564
+" style="fill: none; stroke: #277eb6; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 115.220571 102.23189
+L 206.888461 102.23189
+" style="fill: none; stroke: #277eb6; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 115.220571 10.564
+L 206.888461 10.564
+" style="fill: none; stroke: #277eb6; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_2">
+    <!-- Generator B -->
+    <g style="fill: #24343a" transform="translate(137.294516 8.064) scale(0.072 -0.072)">
+     <defs>
+      <path id="JetBrainsMono-Bold-1a" d="M 493 0
+L 493 4672
+L 1926 4672
+Q 2598 4672 2998 4345
+Q 3398 4019 3398 3469
+Q 3398 3085 3177 2809
+Q 2957 2534 2605 2477
+L 2605 2464
+Q 2867 2432 3072 2275
+Q 3277 2118 3392 1872
+Q 3507 1626 3507 1331
+Q 3507 928 3321 627
+Q 3136 326 2797 163
+Q 2458 0 1997 0
+L 493 0
+z
+M 1274 2746
+L 1914 2746
+Q 2227 2746 2412 2915
+Q 2598 3085 2598 3379
+Q 2598 3667 2416 3836
+Q 2234 4006 1914 4006
+L 1274 4006
+L 1274 2746
+z
+M 1274 666
+L 1952 666
+Q 2304 666 2505 854
+Q 2707 1043 2707 1370
+Q 2707 1696 2505 1897
+Q 2304 2099 1952 2099
+L 1274 2099
+L 1274 666
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#JetBrainsMono-Bold-39"/>
+     <use xlink:href="#JetBrainsMono-Bold-e1" transform="translate(60 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-11b" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-e1" transform="translate(180 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-140" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-bd" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-14c" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-122" transform="translate(420 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-140" transform="translate(480 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-3be" transform="translate(540 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-1a" transform="translate(600 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_12">
+    <path d="M 0.72 210.4
+L 92.38789 210.4
+L 92.38789 118.73211
+L 0.72 118.73211
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p75de234c1c)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAH8AAAB/CAYAAADGvR0TAAACqUlEQVR4nO3dO1LEMBBFUQ/lpRAqJIGAxZOwAe0HMigmGJer1VKbe09GwGDmVVvW17fnl7evTUhPqy9A6xg+mOGDGT6Y4YMZPpjhgxk+mOGDGT6Y4YPtWzH98+PPz+31faukF7++M6x8MMMHM3ywPdrmRV25zbw6Kx/M8MEMH2wf3UaP7gePfsbIfuboJ6539fOOlQ9m+GCGD1ZubP+oXbz62HordL1WPpjhgxk+WPk2Pyp7nODKrHwwwwczfLDb0f787Pn76OeP/rxov3zmM0Z0zMDKBzN8MMMHWz6ff3bs/qhNrbZ+oD24ntXzFFY+mOGDGT5Y+rr90W10tN9daT59NSsfzPDBDB9sr9bGzt4XQGblgxk+mOGDTZ/P/29a8nqCzGu18sEMH8zwwYbP519dD64nuNL3ZeWDGT6Y4YP9+716o7XCbfhZVj6Y4YMZPphtftBRv//RuMHqtQlWPpjhgxk+WHqbn73/fnW/uyXO52f/r1Y+mOGDGT7Y9H7+6jZav6x8MMMHM3yw4Xv1Zqu+pq4V/v6sfDDDBzN8MMMHM3wwwwczfLBya/iiZ/dm68FzCM+cxRv92/fcn68f3vbBDB9s+Zk8o/e/V3vHTgs8k7iGT2m87YMZPtj0s3ez599Hv2OnB58hzvy+e/U0jbd9MMMHO+znn1X57Nlq5+r1xesPrXwwwwcrP7y7eulzX/hK9OxXx1r5YIYPZvhgw7t6V9MHL43KNPp5yMoHM3wwwwdLf4V6VHab2pJf3+qUrkrytg9m+GDltmtlmz130B6M16+et7DywQwfzPDBwm3+6HZr9jhCD265Hvm3Xbqtabztgxk+2PJ+fvQokmg72RYe6zJ7K9o9Kx/M8MEMHwy/hi+b8/kqyds+mOGD2eaDWflghg9m+BvXN6o16pVSyrxVAAAAAElFTkSuQmCC" id="imagecb72bb7adc" transform="scale(1 -1) translate(0 -91.44)" x="0.72" y="-118.96" width="91.44" height="91.44"/>
+   </g>
+   <g id="matplotlib.axis_5"/>
+   <g id="matplotlib.axis_6"/>
+   <g id="patch_13">
+    <path d="M 0.72 210.4
+L 0.72 118.73211
+" style="fill: none; stroke: #d99a13; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 92.38789 210.4
+L 92.38789 118.73211
+" style="fill: none; stroke: #d99a13; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 0.72 210.4
+L 92.38789 210.4
+" style="fill: none; stroke: #d99a13; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 0.72 118.73211
+L 92.38789 118.73211
+" style="fill: none; stroke: #d99a13; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_3">
+    <!-- Generator C -->
+    <g style="fill: #24343a" transform="translate(22.793945 116.23211) scale(0.072 -0.072)">
+     <defs>
+      <path id="JetBrainsMono-Bold-1b" d="M 1971 -64
+Q 1517 -64 1184 105
+Q 851 275 668 585
+Q 486 896 486 1318
+L 486 3354
+Q 486 3776 668 4086
+Q 851 4397 1184 4566
+Q 1517 4736 1971 4736
+Q 2419 4736 2752 4566
+Q 3085 4397 3270 4086
+Q 3456 3776 3456 3354
+L 2650 3354
+Q 2650 3680 2474 3856
+Q 2298 4032 1971 4032
+Q 1645 4032 1465 3856
+Q 1286 3680 1286 3354
+L 1286 1318
+Q 1286 992 1465 816
+Q 1645 640 1971 640
+Q 2298 640 2474 816
+Q 2650 992 2650 1318
+L 3456 1318
+Q 3456 896 3270 585
+Q 3085 275 2752 105
+Q 2419 -64 1971 -64
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#JetBrainsMono-Bold-39"/>
+     <use xlink:href="#JetBrainsMono-Bold-e1" transform="translate(60 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-11b" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-e1" transform="translate(180 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-140" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-bd" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-14c" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-122" transform="translate(420 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-140" transform="translate(480 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-3be" transform="translate(540 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-1b" transform="translate(600 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_17">
+    <path d="M 115.220571 210.4
+L 206.888461 210.4
+L 206.888461 118.73211
+L 115.220571 118.73211
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p06fd6b542b)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAH8AAAB/CAYAAADGvR0TAAACxElEQVR4nO3dO07EMBRG4QF5KZQuaZiCxdOwAe8H+hEay/h1nXO+DoEg4dedGz+SvLy9339uQnrdfQDax/DBDB/M8MEMH8zwwQwfLPX+gvL99fT7+ePztlLteEbLC8+v9dxqx2blgxk+mOGDdff83T35sa89fv3492p9sAS7hnmmdq41Vj6Y4YMZPlja3aNn6+3xs8faO+csrHwwwwczfLDmcX7vODqafND5jD4WKx/M8MEMHyydvp6u/7PywQwfzPDBUu/Ycvc4uHdcXirXKFe+hrHywQwfzPDBlu/hm623R+dAc/mz9w5Y+WCGD2b4YJfr+b3j/DJ5XP9s/8Dq6w0rH8zwwQwf7Ph79Xrlzj4bec9fjZUPZvhghg+WTt8nP/saonTey9dyPquvh6x8MMMHM3ywy83t715DLx19u/d3tV5vWPlghg9m+GDbe370ufAc/Ph6WPlghg9m+GCGD2b4YIYPZvhgzc/eHf0s26uPu0vD/2P1swKsfDDDBzN8sOFz++R98Kuft+87dvRvfuyDGT5YuHfpzv75k+SB+wP/YuWDGT6Y4YOlaH0p+ji/BHu+QA8rH8zwwQwfLEXvedHeZ58nj71XsvLBDB/M8MG236t38rttV/NduhrGj30wwwdLq3vy6B4++xk65cJrFVY+mOGDGT5Yutq7bUfPvedAPXo0Kx/M8MEMHyzcHr7WeYST19N3s/LBDB8s3JLu6NeGt36/gNqIlQ9m+GCGDzb9Fu3RovfkMvD4Zk8tW/lghg9m+GDTb9da/UjR3XLHEvbq5WMrH8zwwQwfbPjW7drPt2pd0j1521UZvK5RY+WDGT6Y4YMN38Y12+5tXTnw+n9rFlY+mOGDGT5YuD18NdHG+Xnh3/OR6xrGj30wwwer9vzT5sqjPa41MisfzPDBDB/s5e39/rP7ILSHlQ9m+GCGf+P6Bfg1+lfWnYIoAAAAAElFTkSuQmCC" id="image706f90e0d1" transform="scale(1 -1) translate(0 -91.44)" x="115.2" y="-118.96" width="91.44" height="91.44"/>
+   </g>
+   <g id="matplotlib.axis_7"/>
+   <g id="matplotlib.axis_8"/>
+   <g id="patch_18">
+    <path d="M 115.220571 210.4
+L 115.220571 118.73211
+" style="fill: none; stroke: #b86b65; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 206.888461 210.4
+L 206.888461 118.73211
+" style="fill: none; stroke: #b86b65; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 115.220571 210.4
+L 206.888461 210.4
+" style="fill: none; stroke: #b86b65; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 115.220571 118.73211
+L 206.888461 118.73211
+" style="fill: none; stroke: #b86b65; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_4">
+    <!-- Generator D -->
+    <g style="fill: #24343a" transform="translate(137.294516 116.23211) scale(0.072 -0.072)">
+     <defs>
+      <path id="JetBrainsMono-Bold-21" d="M 480 0
+L 480 4672
+L 1869 4672
+Q 2342 4672 2691 4489
+Q 3040 4307 3232 3980
+Q 3424 3654 3424 3213
+L 3424 1466
+Q 3424 1024 3232 694
+Q 3040 365 2691 182
+Q 2342 0 1869 0
+L 480 0
+z
+M 1280 717
+L 1869 717
+Q 2214 717 2419 918
+Q 2624 1120 2624 1466
+L 2624 3213
+Q 2624 3552 2419 3753
+Q 2214 3955 1869 3955
+L 1280 3955
+L 1280 717
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#JetBrainsMono-Bold-39"/>
+     <use xlink:href="#JetBrainsMono-Bold-e1" transform="translate(60 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-11b" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-e1" transform="translate(180 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-140" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-bd" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-14c" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-122" transform="translate(420 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-140" transform="translate(480 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-3be" transform="translate(540 0)"/>
+     <use xlink:href="#JetBrainsMono-Bold-21" transform="translate(600 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pef17580ac0">
+   <rect x="0.72" y="10.564" width="91.66789" height="91.66789"/>
+  </clipPath>
+  <clipPath id="pf957d96f29">
+   <rect x="115.220571" y="10.564" width="91.66789" height="91.66789"/>
+  </clipPath>
+  <clipPath id="p75de234c1c">
+   <rect x="0.72" y="118.73211" width="91.66789" height="91.66789"/>
+  </clipPath>
+  <clipPath id="p06fd6b542b">
+   <rect x="115.220571" y="118.73211" width="91.66789" height="91.66789"/>
+  </clipPath>
+ </defs>
+</svg>

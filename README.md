@@ -33,7 +33,7 @@ The policy acts directly in POGEMA without shielding. Complete success means eve
 
 ![Complete success and relative cost across the paper benchmark](assets/results.png)
 
-*Across 1,120 scenarios, complete success rose from 86.8% with LC-MAPF to 95.7% with Evo-MAPF. Evo-MAPF improved in 14 settings and tied in 21.* [Figure data and build instructions](https://github.com/CognitiveAISystems/Evo-MAPF/tree/paper-evidence/paper_artifacts)
+*Across 1,120 scenarios, complete success rose from 86.8% with LC-MAPF to 95.7% with Evo-MAPF. Evo-MAPF improved in 14 settings and tied in 21.* [Figure data and build instructions](paper_artifacts/README.md)
 
 ## Run evolution
 

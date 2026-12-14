@@ -1,0 +1,40 @@
+{
+  "insights": [
+    {
+      "ordinal": 18,
+      "program_short": "2a7b3845",
+      "kind": "candidate_reflection",
+      "map_asset": "evolved-rings-rivers_32x32_seed2.png",
+      "raw": "adversarial_gap_before=0.2371 fails gate (needs >=0.3); LC-MAPF nearly matches LaCAM (csr 0.985 vs 1.0, isr 0.999 vs 1.0). Rings+spokes too easy. Mutation should increase congestion: reduce spoke_width to force tighter single-file conflicts or add more head-on corridor merge points.",
+      "paper_excerpt": "Rings + spokes remain too easy; add tighter merge points."
+    },
+    {
+      "ordinal": 44,
+      "program_short": "20ff5cd3",
+      "kind": "lineage_reflection",
+      "map_assets": [
+        "warehouse-parent-43_32x32_seed2.png",
+        "evolved-warehouse-lattice_32x32_seed2.png"
+      ],
+      "map_labels": [
+        "parent #43",
+        "child #44"
+      ],
+      "parent_gap": 0.21218,
+      "child_gap": 0.26327,
+      "raw": "Widened cross_aisle spacing (6-9->8-11) and slashed door_gap_prob (0.04-0.08->0.0-0.02) removing alternate routes. Fewer bypass paths force serialization, boosting adversarial_gap +24.1%; lesson: scarcity of detours amplifies coordination conflicts LaCAM handles better.",
+      "paper_excerpt": "Fewer detours raised Gap by 24%; still below the 0.30 gate."
+    },
+    {
+      "ordinal": 81,
+      "program_short": "19c987b8",
+      "kind": "lineage_reflection",
+      "map_assets": [
+        "promoted-p3-mixed_32x32_seed0.png",
+        "promoted-p3-mixed_32x32_seed1.png"
+      ],
+      "raw": "Introduced scipy MST/braided-maze family for even seeds alongside hub-spoke for odd. Novel topology dropped adversarial_gap_before 1.12->0.35 (-69%): braided loops give LC-MAPF too many routes, reducing LaCAM's advantage; lesson: mazes with loops ease coordination, hurting gap.",
+      "paper_excerpt": "Room lineage + maze-family code produced a mixed phenotype."
+    }
+  ]
+}

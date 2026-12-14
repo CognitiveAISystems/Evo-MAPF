@@ -1,0 +1,71 @@
+{
+  "data_partitions": [
+    {
+      "data": "Diagnostics",
+      "scale": "200 scenarios per generator; 32 agents",
+      "role": "Measure structural and expert-policy diagnostics; supply reflection evidence"
+    },
+    {
+      "data": "Generator demonstrations",
+      "scale": "2050 scenarios; 16 of 32 minibatch samples",
+      "role": "Generator-specific expert supervision"
+    },
+    {
+      "data": "Pretraining-distribution replay",
+      "scale": "16 of 32 samples: 8 maze, 4 house, 4 random",
+      "role": "Retain supervision from the original distributions"
+    },
+    {
+      "data": "Validation",
+      "scale": "604 fixed scenarios; 64–256 agents",
+      "role": "Select intermediate policies and accept updates"
+    },
+    {
+      "data": "Test",
+      "scale": "1920 fixed scenarios; 32–512 agents",
+      "role": "Evaluate final policies only"
+    }
+  ],
+  "adaptation_settings": [
+    {
+      "setting": "Initial policy",
+      "value": "LC-MAPF, 800k-step model"
+    },
+    {
+      "setting": "Maximum update length",
+      "value": "20000 optimization steps"
+    },
+    {
+      "setting": "Batch mix",
+      "value": "8 maze, 4 house, 4 random, 16 candidate"
+    },
+    {
+      "setting": "Optimizer",
+      "value": "Reset before each generator update"
+    },
+    {
+      "setting": "Learning rate",
+      "value": "0.0003"
+    },
+    {
+      "setting": "KL reference",
+      "value": "Policy before current generator update"
+    },
+    {
+      "setting": "KL weight",
+      "value": "0.10"
+    },
+    {
+      "setting": "Validation interval",
+      "value": "2000 steps"
+    },
+    {
+      "setting": "Policy selection",
+      "value": "Lowest validation-set SoC"
+    },
+    {
+      "setting": "Policy-update margin",
+      "value": "Improvement strictly greater than 100 raw SoC units"
+    }
+  ]
+}

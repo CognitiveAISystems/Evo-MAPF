@@ -59,6 +59,7 @@ override-dependencies = [
 
 [tool.uv.workspace]
 members = ["map_generator_tools", "skydiscover"]
+exclude = ["paper_artifacts"]
 
 [tool.setuptools]
 packages = []

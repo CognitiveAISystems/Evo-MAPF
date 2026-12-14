@@ -28,3 +28,5 @@ LC-MAPF/lacam/cmake_install.cmake
 
 LC-MAPF/lc_mapf/.rendered.*
 lacam_log.txt
+
+paper_artifacts/build/

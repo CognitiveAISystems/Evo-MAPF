@@ -1,0 +1,19 @@
+[project]
+name = "evo-mapf-paper-artifacts"
+version = "1.0.0"
+description = "CPU-only figures and numerical evidence for the submitted Evo-MAPF paper"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "matplotlib==3.11.0",
+  "numpy==2.5.1",
+  "pandas==3.0.3",
+  "seaborn==0.13.2",
+  "pillow==12.3.0",
+  "pyyaml==6.0.3",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = []

@@ -1,0 +1,3 @@
+evaluation_mode,family,method_id,method,status,reason_code,reason
+unshielded,paris_1_256,hmagat_unshielded,H-MAGAT,unavailable,map_colouring_timeout,H-MAGAT graph colouring did not complete within the 30-minute preprocessing budget for Paris and is excluded for this family.
+cs_pibt,paris_1_256,hmagat_cs_pibt,H-MAGAT,unavailable,map_colouring_timeout,H-MAGAT graph colouring did not complete within the 30-minute preprocessing budget for Paris and is excluded for this family.

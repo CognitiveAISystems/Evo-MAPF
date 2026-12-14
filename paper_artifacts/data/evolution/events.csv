@@ -1,0 +1,20 @@
+run,type,ordinal,solution_iteration,policy_iteration,policy_id,policy_label,policy_docstring
+July,promotion,3,0.0,,06e226b1-7919-476c-9a81-e1670b0918a1,checkpoint promotion,
+July,meta_trigger,17,32.0,,,,
+July,meta_trigger,17,47.0,,,,
+July,meta_trigger,17,62.0,,,,
+July,meta_trigger,17,77.0,,,,
+July,meta_trigger,17,92.0,,,,
+July,meta_trigger,17,107.0,,,,
+July,meta_trigger,17,122.0,,,,
+July,meta_trigger,17,137.0,,,,
+July,meta_trigger,17,152.0,,,,
+July,promotion,23,172.0,,11c42021-53db-41ae-b81c-232aa26b30fa,checkpoint promotion,
+July,meta_trigger,41,190.0,,,,
+July,meta_trigger,55,205.0,,,,
+July,meta_switch,55,,1.0,3e879b84-c318-419f-99eb-3358ec0e1fdb,top exploit + anti-stagnation,Exploit-the-top search strategy with anti-stagnation labels.
+July,meta_trigger,69,220.0,,,,
+July,meta_switch,69,,2.0,ab1d07af-9c7a-4834-a763-2ef5a95a9c07,champion refinement,Champion-focused refinement search strategy.
+July,promotion,81,232.0,,19c987b8-8544-4143-8287-3283dc1cf066,checkpoint promotion,
+July,meta_trigger,83,234.0,,,,
+July,meta_switch,83,,3.0,91b6a573-4cda-44c3-b9c2-77fb63d5d866,few-positive exploit,Plateau-aware exploit-the-few-positives search strategy.
