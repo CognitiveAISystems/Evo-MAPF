@@ -1,0 +1,51 @@
+--- a/grid_config_generator.py
++++ b/grid_config_generator.py
+@@ -116,7 +116,8 @@
+ def _get_components(obstacles, map_w, start_id=START_ID, moves=MOVES):
+     grid = obstacles.copy()
+
+-    components = bfs(grid, moves, map_w, start_id, free_cell=0)
++    # POGEMA 1.4 removed the redundant map-width argument used by H-MAGAT.
++    components = bfs(grid, moves, start_id, free_cell=0)
+     return grid, components
+
+
+--- a/lacam/lacam3/src/dist_table.cpp
++++ b/lacam/lacam3/src/dist_table.cpp
+@@ -1,4 +1,7 @@
+ #include "../include/dist_table.hpp"
++
++#include <algorithm>
++#include <atomic>
+
+ DistTable::DistTable(const Instance &ins)
+     : K(ins.G->V.size()), table(ins.N, std::vector<int>(K, K))
+@@ -31,10 +34,26 @@
+     }
+   };
+
++  // The upstream implementation launches one std::async thread per agent.
++  // Bound preprocessing parallelism so batched high-agent runs do not exhaust
++  // the container's thread/PID budget.
++  constexpr size_t MAX_BFS_WORKERS = 10;
++  const auto worker_count = std::min<size_t>(ins->N, MAX_BFS_WORKERS);
++  std::atomic<size_t> next_agent{0};
++  auto worker = [&]() {
++    while (true) {
++      const auto i = next_agent.fetch_add(1);
++      if (i >= ins->N) return;
++      bfs(static_cast<int>(i));
++    }
++  };
++
+   auto pool = std::vector<std::future<void>>();
+-  for (size_t i = 0; i < ins->N; ++i) {
+-    pool.emplace_back(std::async(std::launch::async, bfs, i));
++  pool.reserve(worker_count);
++  for (size_t i = 0; i < worker_count; ++i) {
++    pool.emplace_back(std::async(std::launch::async, worker));
+   }
++  for (auto &future : pool) future.get();
+ }
+
+ int DistTable::get(const int i, const int v_id) { return table[i][v_id]; }

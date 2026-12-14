@@ -1,0 +1,51 @@
+TASK DEFINITION - LC-MAPF MAP EVOLUTION FOR FINETUNING
+
+Goal: write Python map generator programs that produce POGEMA obstacle maps useful for finetuning LC-MAPF. A good generator creates solvable multi-agent scenarios where LaCAM performs well, LC-MAPF initially struggles, and finetuning on LaCAM demonstrations improves LC-MAPF benchmark performance.
+
+WHAT THE GENERATOR MUST IMPLEMENT
+
+Your program must define:
+
+```python
+def entrypoint():
+    def generate_map(seed: int, **kwargs) -> str:
+        return map_string
+    return generate_map
+```
+
+Contract:
+- Deterministic: the same seed, width, and height must produce the same map.
+- The evaluator calls `generate_map(seed, width=W, height=H)` on square maps.
+- Return a rectangular newline-separated grid using only `'.'` for free cells and `'#'` for obstacles.
+- Do not emit extra text, non-rectangular rows, nondeterministic randomness, nearly empty maps, or nearly all-wall maps.
+
+EVALUATION SIGNAL
+
+Candidates are filtered from cheap checks to expensive training:
+1. Format and connectivity: maps must have enough connected free space. One large connected free component is safest; many tiny components are heavily penalized.
+2. LaCAM: maps must remain solvable for multi-agent scenarios.
+3. Adversarial gap: LaCAM should outperform pretrained LC-MAPF on the generated scenarios.
+4. Finetuning: candidates that pass the gates are converted into LaCAM demonstration data and used to adapt LC-MAPF; benchmark improvement is the final target signal.
+
+The search ranks candidates by a tiered fitness signal. Passing later stages is always better than failing earlier gates, and completed finetuning is judged by benchmark sum-of-cost improvement.
+
+MAP DESIGN GUIDANCE
+
+Prefer structured, learnable maps over pure noise. Explore diverse topology families; do not converge on one template. Useful motifs include:
+- rooms, zones, BSP partitions, rings, districts, tunnels, grids, warehouse shelves, or backbone corridors;
+- asymmetric gateways, bridges, shortcuts, bottlenecks, passing bays, and controlled meeting points;
+- internal walls, pillars, L/T/cross shapes, diagonal barriers, mixed shelf patterns, and maze-like local structure;
+- seed-dependent changes in topology, not only obstacle noise.
+
+Target maps should be solvable but coordination-heavy: head-on corridors, narrow doors, merge points, U-turns, dead ends, priority conflicts, and congestion can all expose useful LC-MAPF weaknesses. Keep obstacle density moderate enough that LaCAM can still solve many scenarios.
+
+OPTIONAL MAP-GENERATOR TOOLS
+
+You may import helpers from `map_generator_tools`, or implement custom variants when that gives better topology:
+- Grid utilities: `create_grid`, `grid_to_string`, `set_borders`, `count_free_neighbors`.
+- Connectivity/corridors: `find_connected_components`, `ensure_connectivity`, `carve_l_corridor`, `carve_winding_corridor`, `carve_straight_line`.
+- Layouts and rooms: `place_rooms_random`, `bsp_split`, `connect_rooms_mst`, `add_room_obstacles`, `build_warehouse`, `build_dense_warehouse`.
+- Maze/detail/density: `build_dfs_maze`, `add_bottlenecks`, `add_corridor_obstacles`, `narrow_corridors`, `get_density`, `clamp_density`.
+- Graph utilities: `DIRS4`, `UnionFind`.
+
+Library helpers are optional building blocks, not a required architecture. Custom code is encouraged when it creates distinct map structure or better training signal.

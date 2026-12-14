@@ -1,0 +1,27 @@
+--- a/lacam/lacam3/src/graph.cpp
++++ b/lacam/lacam3/src/graph.cpp
+@@ -1,4 +1,5 @@
+ #include "../include/graph.hpp"
++#include <sstream>
+
+ Vertex::Vertex(int _id, int _index, int _x, int _y)
+     : id(_id), index(_index), x(_x), y(_y), neighbor()
+--- a/lacam/lacam3/src/instance.cpp
++++ b/lacam/lacam3/src/instance.cpp
+@@ -1,4 +1,5 @@
+ #include "../include/instance.hpp"
++#include <sstream>
+
+ Instance::~Instance()
+ {
+--- a/lacam/lacam3/src/post_processing.cpp
++++ b/lacam/lacam3/src/post_processing.cpp
+@@ -82,7 +82,7 @@
+ {
+   // map name
+   std::smatch results;
+-  const auto map_recorded_name = 'tmp_map';
++  const auto map_recorded_name = "tmp_map";
+
+   // for instance-specific values
+   auto dist_table = DistTable(ins);

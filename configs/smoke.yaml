@@ -1,0 +1,81 @@
+experiment:
+  name: evomapf-lc-mapf-smoke
+  runs_root: runs
+  initial_checkpoint: weights/lc_mapf.pt
+
+search:
+  evaluator: problems/evomapf/skydiscover/evaluate.py
+  config: configs/skydiscover_smoke.yaml
+  initial_programs_dir: problems/evomapf/initial_programs
+  initial_program_files: [corridors_rooms.py]
+  iterations: 1
+  checkpoint_interval: 1
+
+resources:
+  validation_gpu: 0
+  training_gpus: [0]
+  validation_poll_seconds: 2
+  training_poll_seconds: 2
+  done_poll_seconds: 2
+  startup_timeout_seconds: 120
+  shutdown_timeout_seconds: 120
+
+data:
+  base_datasets:
+    mazes: data_smoke/mazes
+    house: data_smoke/house
+    random: data_smoke/random
+
+runtime:
+  validation:
+    size_start: 24
+    size_end: 25
+    size_step: 1
+    num_map_seeds: 1
+    num_scenario_seeds: 1
+    lacam_workers: 1
+  thresholds:
+    connectivity: 0.000001
+    lacam_success: 0.000001
+    adversarial_gap: 0.0
+  training:
+    finetune_steps: 20
+    eval_interval: 10
+    ckpt_every_n_eval: 1
+    reset_optimizer_state: true
+    learning_rate: 0.0003
+    min_lr: 0.00003
+    kl_weight: 0.1
+    kl_temperature: 1.0
+    kl_mask_invalid_targets: true
+    freeze_policy: none
+    lora_enabled: false
+    data_mode: base_candidate
+    batch_sizes: [4, 2, 2, 2]
+    enforce_total_batch_size: 10
+    checkpoint_selection:
+      enabled: true
+      stride_steps: 10
+      include_final: true
+      benchmark_all_checkpoints: false
+      metric: avg_soc
+      mode: min
+      timeout_seconds: 1800
+  dataset_generation:
+    gt_data_per_file: 2
+    gt_total_files: 1
+    gt_num_agents: 32
+    gt_workers: 1
+    gt_max_retry: 2
+    dataset_samples_per_file: 16
+    dataset_workers: 1
+  benchmark:
+    base_path: eval_configs_smoke
+    folders: [00-smoke]
+    devices: auto
+    workers_per_device: 1
+  lc_mapf:
+    use_cs_pibt: false
+  waits:
+    train_benchmark_wait_step: 10
+    train_benchmark_timeout: 3600

@@ -1,0 +1,4530 @@
+{
+  "schemaVersion": 1,
+  "displayMaxOrdinal": 83,
+  "summary": {
+    "programs": 83,
+    "gapScores": 77,
+    "gapPassed": 19,
+    "finetuned": 19,
+    "positive": 5,
+    "promoted": 3,
+    "finalCumulativeReduction": 23.55479582712862
+  },
+  "style": {
+    "fontFamily": "JetBrains Mono Local",
+    "axesBackground": "#F4F7F8",
+    "gapBackground": "#E4EEF2",
+    "grid": "#C2CDD1",
+    "border": "#8FA4AD",
+    "text": "#24343A",
+    "muted": "#65757C",
+    "separator": "#748E99",
+    "checkpointCore": "#6D28D9",
+    "checkpointHighlight": "#F0ABFC",
+    "policyShade": "#7D8790",
+    "familyColors": {
+      "Rooms / districts": "#277EB6",
+      "Mazes / tunnels": "#DF4F98",
+      "Warehouse / lattice": "#D99A13",
+      "Rings / rivers": "#00A6B8",
+      "Organic / random": "#B86B65"
+    }
+  },
+  "chart": {
+    "gapGate": 0.3,
+    "gapDomain": [
+      0.0,
+      1.5
+    ],
+    "socDomain": [
+      0.0,
+      28.0
+    ],
+    "gapSpan": [
+      0.025,
+      0.315
+    ],
+    "socSpan": [
+      0.37,
+      0.97
+    ]
+  },
+  "phases": [
+    {
+      "id": "random",
+      "label": "Random Sampling",
+      "start": 0.5,
+      "end": 55.5,
+      "shade": 0.0
+    },
+    {
+      "id": "elite",
+      "label": "Elite Search + Restarts",
+      "start": 55.5,
+      "end": 69.5,
+      "shade": 0.05
+    },
+    {
+      "id": "champion",
+      "label": "Champion Refinement",
+      "start": 69.5,
+      "end": 83.5,
+      "shade": 0.018
+    }
+  ],
+  "families": [
+    {
+      "id": "Rooms / districts",
+      "label": "Rooms",
+      "color": "#277EB6"
+    },
+    {
+      "id": "Mazes / tunnels",
+      "label": "Mazes",
+      "color": "#DF4F98"
+    },
+    {
+      "id": "Warehouse / lattice",
+      "label": "Warehouse",
+      "color": "#D99A13"
+    },
+    {
+      "id": "Rings / rivers",
+      "label": "Rings",
+      "color": "#00A6B8"
+    },
+    {
+      "id": "Organic / random",
+      "label": "Random",
+      "color": "#B86B65"
+    }
+  ],
+  "events": [
+    {
+      "run": "July",
+      "type": "promotion",
+      "ordinal": "3",
+      "timestamp": "2026-07-11T03:57:17.080722",
+      "solution_iteration": "0.0",
+      "policy_iteration": "",
+      "policy_id": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "policy_label": "checkpoint promotion",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_trigger",
+      "ordinal": "17",
+      "timestamp": "2026-07-11T15:46:21.413000",
+      "solution_iteration": "32.0",
+      "policy_iteration": "",
+      "policy_id": "",
+      "policy_label": "",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_trigger",
+      "ordinal": "17",
+      "timestamp": "2026-07-11T15:50:44.914000",
+      "solution_iteration": "47.0",
+      "policy_iteration": "",
+      "policy_id": "",
+      "policy_label": "",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_trigger",
+      "ordinal": "17",
+      "timestamp": "2026-07-11T15:55:06.520000",
+      "solution_iteration": "62.0",
+      "policy_iteration": "",
+      "policy_id": "",
+      "policy_label": "",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_trigger",
+      "ordinal": "17",
+      "timestamp": "2026-07-11T15:59:28.352000",
+      "solution_iteration": "77.0",
+      "policy_iteration": "",
+      "policy_id": "",
+      "policy_label": "",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_trigger",
+      "ordinal": "17",
+      "timestamp": "2026-07-11T16:03:50.091000",
+      "solution_iteration": "92.0",
+      "policy_iteration": "",
+      "policy_id": "",
+      "policy_label": "",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_trigger",
+      "ordinal": "17",
+      "timestamp": "2026-07-11T16:08:11.642000",
+      "solution_iteration": "107.0",
+      "policy_iteration": "",
+      "policy_id": "",
+      "policy_label": "",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_trigger",
+      "ordinal": "17",
+      "timestamp": "2026-07-11T16:12:35.848000",
+      "solution_iteration": "122.0",
+      "policy_iteration": "",
+      "policy_id": "",
+      "policy_label": "",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_trigger",
+      "ordinal": "17",
+      "timestamp": "2026-07-11T16:16:58.553000",
+      "solution_iteration": "137.0",
+      "policy_iteration": "",
+      "policy_id": "",
+      "policy_label": "",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_trigger",
+      "ordinal": "17",
+      "timestamp": "2026-07-11T16:21:22.357000",
+      "solution_iteration": "152.0",
+      "policy_iteration": "",
+      "policy_id": "",
+      "policy_label": "",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "promotion",
+      "ordinal": "23",
+      "timestamp": "2026-07-12T04:24:26.574206",
+      "solution_iteration": "172.0",
+      "policy_iteration": "",
+      "policy_id": "11c42021-53db-41ae-b81c-232aa26b30fa",
+      "policy_label": "checkpoint promotion",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_trigger",
+      "ordinal": "41",
+      "timestamp": "2026-07-13T10:49:11.724000",
+      "solution_iteration": "190.0",
+      "policy_iteration": "",
+      "policy_id": "",
+      "policy_label": "",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_trigger",
+      "ordinal": "55",
+      "timestamp": "2026-07-14T07:39:01.859000",
+      "solution_iteration": "205.0",
+      "policy_iteration": "",
+      "policy_id": "",
+      "policy_label": "",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_switch",
+      "ordinal": "55",
+      "timestamp": "2026-07-14T07:39:39.416000",
+      "solution_iteration": "",
+      "policy_iteration": "1.0",
+      "policy_id": "3e879b84-c318-419f-99eb-3358ec0e1fdb",
+      "policy_label": "top exploit + anti-stagnation",
+      "policy_docstring": "Exploit-the-top search strategy with anti-stagnation labels."
+    },
+    {
+      "run": "July",
+      "type": "meta_trigger",
+      "ordinal": "69",
+      "timestamp": "2026-07-15T22:44:44.584000",
+      "solution_iteration": "220.0",
+      "policy_iteration": "",
+      "policy_id": "",
+      "policy_label": "",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_switch",
+      "ordinal": "69",
+      "timestamp": "2026-07-15T22:45:22.804000",
+      "solution_iteration": "",
+      "policy_iteration": "2.0",
+      "policy_id": "ab1d07af-9c7a-4834-a763-2ef5a95a9c07",
+      "policy_label": "champion refinement",
+      "policy_docstring": "Champion-focused refinement search strategy."
+    },
+    {
+      "run": "July",
+      "type": "promotion",
+      "ordinal": "81",
+      "timestamp": "2026-07-18T16:26:48.205604",
+      "solution_iteration": "232.0",
+      "policy_iteration": "",
+      "policy_id": "19c987b8-8544-4143-8287-3283dc1cf066",
+      "policy_label": "checkpoint promotion",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_trigger",
+      "ordinal": "83",
+      "timestamp": "2026-07-19T01:58:06.017000",
+      "solution_iteration": "234.0",
+      "policy_iteration": "",
+      "policy_id": "",
+      "policy_label": "",
+      "policy_docstring": ""
+    },
+    {
+      "run": "July",
+      "type": "meta_switch",
+      "ordinal": "83",
+      "timestamp": "2026-07-19T01:58:44.526000",
+      "solution_iteration": "",
+      "policy_iteration": "3.0",
+      "policy_id": "91b6a573-4cda-44c3-b9c2-77fb63d5d866",
+      "policy_label": "few-positive exploit",
+      "policy_docstring": "Plateau-aware exploit-the-few-positives search strategy."
+    }
+  ],
+  "programs": [
+    {
+      "ordinal": 1,
+      "programId": "b1000400-8fe4-469a-834b-c2ca61de1999",
+      "programShort": "b1000400",
+      "codeId": "5e121a7e-26_07_10-17_55_58",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "b1000400-8fe4-469a-834b-c2ca61de1999",
+      "rootStrategy": "cellular_automata_caves",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.9876679197522245,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 750.815,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 805.17,
+        "adversarialGap": 0.07239466446461498,
+        "activeCheckpointReduction": 0.0,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/01/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/01/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/01.json"
+    },
+    {
+      "ordinal": 2,
+      "programId": "30c0dcc3-591b-48c7-b60e-ceea0b1f5bc4",
+      "programShort": "30c0dcc3",
+      "codeId": "62602c80-26_07_10-18_06_40",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "30c0dcc3-591b-48c7-b60e-ceea0b1f5bc4",
+      "rootStrategy": "concentric_rings",
+      "family": "Rings / rivers",
+      "familyLabel": "Rings",
+      "familyColor": "#00A6B8",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.9917324576947303,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 742.475,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 810.305,
+        "adversarialGap": 0.09135661133371484,
+        "activeCheckpointReduction": 0.0,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/02/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/02/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/02.json"
+    },
+    {
+      "ordinal": 3,
+      "programId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "programShort": "06e226b1",
+      "codeId": "d5e723f3-26_07_10-18_16_02",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "rootStrategy": "corridors_rooms",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "Promoted",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": true,
+        "promoted": true
+      },
+      "metrics": {
+        "connectivity": 0.4877285538899575,
+        "expertCsr": 0.995,
+        "expertIsr": 1.0,
+        "expertSoc": 1649.3768844221106,
+        "policyCsr": 0.975,
+        "policyIsr": 0.99625,
+        "policySoc": 3457.36,
+        "adversarialGap": 1.1199113034921062,
+        "activeCheckpointReduction": 0.0,
+        "localSocReduction": 18.04152541373157,
+        "projectedCumulativeReduction": 18.04152541373157
+      },
+      "promotion": {
+        "number": 1,
+        "verifiedSocBefore": 11665.114172894022,
+        "verifiedSocAfter": 9560.549634850544,
+        "localReduction": 18.04152541373157,
+        "cumulativeReduction": 18.04152541373157
+      },
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/03/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/03/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/03.json"
+    },
+    {
+      "ordinal": 4,
+      "programId": "438649b5-6374-4c0e-9190-28d9aea7b24a",
+      "programShort": "438649b5",
+      "codeId": "cb4002af-26_07_11-03_58_03",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "438649b5-6374-4c0e-9190-28d9aea7b24a",
+      "rootStrategy": "deformable_warehouse",
+      "family": "Warehouse / lattice",
+      "familyLabel": "Warehouse",
+      "familyColor": "#D99A13",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 838.48,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 907.07,
+        "adversarialGap": 0.08180278599370293,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/04/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/04/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/04.json"
+    },
+    {
+      "ordinal": 5,
+      "programId": "5c85432f-23bd-44ea-a167-5171f14a4cf9",
+      "programShort": "5c85432f",
+      "codeId": "43d18194-26_07_11-04_07_24",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "5c85432f-23bd-44ea-a167-5171f14a4cf9",
+      "rootStrategy": "diagonal_lattice",
+      "family": "Warehouse / lattice",
+      "familyLabel": "Warehouse",
+      "familyColor": "#D99A13",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1048.33,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1287.18,
+        "adversarialGap": 0.2278385622847769,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/05/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/05/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/05.json"
+    },
+    {
+      "ordinal": 6,
+      "programId": "d2055588-0e5c-4f24-b0c0-2084d72750f1",
+      "programShort": "d2055588",
+      "codeId": "dc267a06-26_07_11-04_18_45",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "d2055588-0e5c-4f24-b0c0-2084d72750f1",
+      "rootStrategy": "fractal_maze",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "Finetuned",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.887920043976659,
+        "expertCsr": 0.97,
+        "expertIsr": 1.0,
+        "expertSoc": 2695.556701030928,
+        "policyCsr": 0.885,
+        "policyIsr": 0.98578125,
+        "policySoc": 3755.15,
+        "adversarialGap": 0.4923076056578409,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": -0.532696475439575,
+        "projectedCumulativeReduction": 17.60493550828649
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/06/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/06/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/06.json"
+    },
+    {
+      "ordinal": 7,
+      "programId": "be5a4845-2b81-4a11-bb9e-f732a2347903",
+      "programShort": "be5a4845",
+      "codeId": "519101a5-26_07_11-13_47_48",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "be5a4845-2b81-4a11-bb9e-f732a2347903",
+      "rootStrategy": "house_generator",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1006.605,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1134.04,
+        "adversarialGap": 0.1265988148280606,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/07/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/07/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/07.json"
+    },
+    {
+      "ordinal": 8,
+      "programId": "464e5674-c733-4721-8a25-6ae20bc80f23",
+      "programShort": "464e5674",
+      "codeId": "b6f15a38-26_07_11-13_58_20",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "464e5674-c733-4721-8a25-6ae20bc80f23",
+      "rootStrategy": "lattice_rooms",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 992.81,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1165.2,
+        "adversarialGap": 0.1736384605312196,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/08/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/08/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/08.json"
+    },
+    {
+      "ordinal": 9,
+      "programId": "2a9a81fd-6c6c-4b71-a667-0b41effcf2fe",
+      "programShort": "2a9a81fd",
+      "codeId": "a57b5555-26_07_11-14_08_41",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "2a9a81fd-6c6c-4b71-a667-0b41effcf2fe",
+      "rootStrategy": "maze_generator",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 826.985,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 935.08,
+        "adversarialGap": 0.13070974685151487,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/09/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/09/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/09.json"
+    },
+    {
+      "ordinal": 10,
+      "programId": "6db6bc21-d0ce-479d-9f4f-d209a3634699",
+      "programShort": "6db6bc21",
+      "codeId": "ea904d67-26_07_11-14_19_01",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "6db6bc21-d0ce-479d-9f4f-d209a3634699",
+      "rootStrategy": "maze_with_plazas",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 789.37,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 857.52,
+        "adversarialGap": 0.08633467195358321,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/10/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/10/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/10.json"
+    },
+    {
+      "ordinal": 11,
+      "programId": "298a598a-ce34-4fe3-97fe-2a741f151a4c",
+      "programShort": "298a598a",
+      "codeId": "1c972966-26_07_11-14_29_19",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "298a598a-ce34-4fe3-97fe-2a741f151a4c",
+      "rootStrategy": "nested_districts",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 994.8,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1104.41,
+        "adversarialGap": 0.11018295134700455,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/11/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/11/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/11.json"
+    },
+    {
+      "ordinal": 12,
+      "programId": "f5db0cae-68b7-40e0-8cc3-0fdada5d9094",
+      "programShort": "f5db0cae",
+      "codeId": "6ca7d2c8-26_07_11-14_39_38",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "f5db0cae-68b7-40e0-8cc3-0fdada5d9094",
+      "rootStrategy": "perlin_islands",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 880.09,
+        "policyCsr": 0.995,
+        "policyIsr": 0.9996875,
+        "policySoc": 991.77,
+        "adversarialGap": 0.13220861289754457,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/12/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/12/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/12.json"
+    },
+    {
+      "ordinal": 13,
+      "programId": "24ebec19-27ad-464c-af12-4251c065c6c9",
+      "programShort": "24ebec19",
+      "codeId": "0c46cde4-26_07_11-14_50_02",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "24ebec19-27ad-464c-af12-4251c065c6c9",
+      "rootStrategy": "random_generator",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.10950867387156835,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 680.29,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 719.98,
+        "adversarialGap": 0.05834276558526519,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/13/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/13/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/13.json"
+    },
+    {
+      "ordinal": 14,
+      "programId": "e5960867-5cdb-4671-9b36-640191f5171f",
+      "programShort": "e5960867",
+      "codeId": "70acafa0-26_07_11-15_00_36",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "e5960867-5cdb-4671-9b36-640191f5171f",
+      "rootStrategy": "river_crossings",
+      "family": "Rings / rivers",
+      "familyLabel": "Rings",
+      "familyColor": "#00A6B8",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 710.04,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 760.67,
+        "adversarialGap": 0.07130584192439862,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/14/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/14/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/14.json"
+    },
+    {
+      "ordinal": 15,
+      "programId": "a0f09643-58b2-4044-a1c5-9816875bc6fd",
+      "programShort": "a0f09643",
+      "codeId": "e4c967d6-26_07_11-15_10_24",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "a0f09643-58b2-4044-a1c5-9816875bc6fd",
+      "rootStrategy": "voronoi_territories",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 827.09,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 894.725,
+        "adversarialGap": 0.08177465572065916,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/15/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/15/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/15.json"
+    },
+    {
+      "ordinal": 16,
+      "programId": "97015a14-aa3f-45c7-8985-0083e92e847d",
+      "programShort": "97015a14",
+      "codeId": "9ed2a70a-26_07_11-15_21_18",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "97015a14-aa3f-45c7-8985-0083e92e847d",
+      "rootStrategy": "warehouse_generator",
+      "family": "Warehouse / lattice",
+      "familyLabel": "Warehouse",
+      "familyColor": "#D99A13",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 968.17,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1068.325,
+        "adversarialGap": 0.10344774161562545,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/16/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/16/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/16.json"
+    },
+    {
+      "ordinal": 17,
+      "programId": "67e2ac43-d122-42b2-8783-6deae62d54dc",
+      "programShort": "67e2ac43",
+      "codeId": "d9959699-26_07_11-15_31_38",
+      "parentId": null,
+      "parentOrdinal": null,
+      "rootId": "67e2ac43-d122-42b2-8783-6deae62d54dc",
+      "rootStrategy": "worm_tunnels",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "seed",
+      "stage": "LaCAM",
+      "iterationFound": 0,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.7988668380579503,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 732.83,
+        "policyCsr": 0.995,
+        "policyIsr": 0.99953125,
+        "policySoc": 818.0,
+        "adversarialGap": 0.12168942873858872,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/17/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/17/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/17.json"
+    },
+    {
+      "ordinal": 18,
+      "programId": "2a7b3845-564e-4b17-bf9d-57a9d4d097a4",
+      "programShort": "2a7b3845",
+      "codeId": "329d5ba2-26_07_11-18_12_10",
+      "parentId": "30c0dcc3-591b-48c7-b60e-ceea0b1f5bc4",
+      "parentOrdinal": 2,
+      "rootId": "30c0dcc3-591b-48c7-b60e-ceea0b1f5bc4",
+      "rootStrategy": "concentric_rings",
+      "family": "Rings / rivers",
+      "familyLabel": "Rings",
+      "familyColor": "#00A6B8",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 167,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.9120016370144826,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1005.965,
+        "policyCsr": 0.985,
+        "policyIsr": 0.99875,
+        "policySoc": 1228.165,
+        "adversarialGap": 0.2371324362676633,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/18/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/18/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/18.json"
+    },
+    {
+      "ordinal": 19,
+      "programId": "3bc46162-d9c1-4ea2-82cf-f0da82e50b5d",
+      "programShort": "3bc46162",
+      "codeId": "5780698d-26_07_11-18_22_55",
+      "parentId": "a0f09643-58b2-4044-a1c5-9816875bc6fd",
+      "parentOrdinal": 15,
+      "rootId": "a0f09643-58b2-4044-a1c5-9816875bc6fd",
+      "rootStrategy": "voronoi_territories",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 168,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.9933939316237972,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 925.995,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1003.94,
+        "adversarialGap": 0.08417432059568361,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/19/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/19/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/19.json"
+    },
+    {
+      "ordinal": 20,
+      "programId": "70241992-bc6f-4fe8-b92a-b17eb0d8b2f4",
+      "programShort": "70241992",
+      "codeId": "d3988426-26_07_11-18_33_19",
+      "parentId": "5c85432f-23bd-44ea-a167-5171f14a4cf9",
+      "parentOrdinal": 5,
+      "rootId": "5c85432f-23bd-44ea-a167-5171f14a4cf9",
+      "rootStrategy": "diagonal_lattice",
+      "family": "Warehouse / lattice",
+      "familyLabel": "Warehouse",
+      "familyColor": "#D99A13",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 169,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1241.39,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1560.455,
+        "adversarialGap": 0.25702237008514633,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/20/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/20/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/20.json"
+    },
+    {
+      "ordinal": 21,
+      "programId": "58bb46c2-a6f5-4269-b1f2-d852c190ddc0",
+      "programShort": "58bb46c2",
+      "codeId": "e4a8682e-26_07_11-18_44_40",
+      "parentId": "6db6bc21-d0ce-479d-9f4f-d209a3634699",
+      "parentOrdinal": 10,
+      "rootId": "6db6bc21-d0ce-479d-9f4f-d209a3634699",
+      "rootStrategy": "maze_with_plazas",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 170,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1211.645,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1354.235,
+        "adversarialGap": 0.11768298470261497,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/21/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/21/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/21.json"
+    },
+    {
+      "ordinal": 22,
+      "programId": "4a953ced-9b9f-46bd-b97e-c7d35a0ef3da",
+      "programShort": "4a953ced",
+      "codeId": "e17925a7-26_07_11-18_55_03",
+      "parentId": "298a598a-ce34-4fe3-97fe-2a741f151a4c",
+      "parentOrdinal": 11,
+      "rootId": "298a598a-ce34-4fe3-97fe-2a741f151a4c",
+      "rootStrategy": "nested_districts",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 171,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1129.05,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1270.115,
+        "adversarialGap": 0.12494132235064882,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/22/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/22/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/22.json"
+    },
+    {
+      "ordinal": 23,
+      "programId": "11c42021-53db-41ae-b81c-232aa26b30fa",
+      "programShort": "11c42021",
+      "codeId": "de43d19b-26_07_11-19_05_22",
+      "parentId": "f5db0cae-68b7-40e0-8cc3-0fdada5d9094",
+      "parentOrdinal": 12,
+      "rootId": "f5db0cae-68b7-40e0-8cc3-0fdada5d9094",
+      "rootStrategy": "perlin_islands",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "Promoted",
+      "iterationFound": 172,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": true,
+        "promoted": true
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.94,
+        "expertIsr": 1.0,
+        "expertSoc": 1548.6808510638298,
+        "policyCsr": 0.67,
+        "policyIsr": 0.93765625,
+        "policySoc": 3249.795,
+        "adversarialGap": 1.4307715815106885,
+        "activeCheckpointReduction": 18.04152541373157,
+        "localSocReduction": 4.760748281526674,
+        "projectedCumulativeReduction": 21.943362084162818
+      },
+      "promotion": {
+        "number": 2,
+        "verifiedSocBefore": 9560.549634850544,
+        "verifiedSocAfter": 9105.395932404892,
+        "localReduction": 4.760748281526674,
+        "cumulativeReduction": 21.943362084162818
+      },
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/23/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/23/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/23.json"
+    },
+    {
+      "ordinal": 24,
+      "programId": "10ecca7e-b08d-4734-a445-0f0d3ad86e04",
+      "programShort": "10ecca7e",
+      "codeId": "e279ac4f-26_07_12-04_26_38",
+      "parentId": "58bb46c2-a6f5-4269-b1f2-d852c190ddc0",
+      "parentOrdinal": 21,
+      "rootId": "6db6bc21-d0ce-479d-9f4f-d209a3634699",
+      "rootStrategy": "maze_with_plazas",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 173,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1624.045,
+        "policyCsr": 0.995,
+        "policyIsr": 0.9996875,
+        "policySoc": 1970.03,
+        "adversarialGap": 0.21835154756333722,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/24/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/24/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/24.json"
+    },
+    {
+      "ordinal": 25,
+      "programId": "1db445ba-303c-487c-ad55-5f81068835c1",
+      "programShort": "1db445ba",
+      "codeId": "9236d338-26_07_12-04_38_07",
+      "parentId": "6db6bc21-d0ce-479d-9f4f-d209a3634699",
+      "parentOrdinal": 10,
+      "rootId": "6db6bc21-d0ce-479d-9f4f-d209a3634699",
+      "rootStrategy": "maze_with_plazas",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 174,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 967.59,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1068.845,
+        "adversarialGap": 0.10464659618226728,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/25/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/25/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/25.json"
+    },
+    {
+      "ordinal": 26,
+      "programId": "de4ffa88-1715-45f1-98cd-3243f7294a52",
+      "programShort": "de4ffa88",
+      "codeId": "c9f9c165-26_07_12-04_48_44",
+      "parentId": "5c85432f-23bd-44ea-a167-5171f14a4cf9",
+      "parentOrdinal": 5,
+      "rootId": "5c85432f-23bd-44ea-a167-5171f14a4cf9",
+      "rootStrategy": "diagonal_lattice",
+      "family": "Warehouse / lattice",
+      "familyLabel": "Warehouse",
+      "familyColor": "#D99A13",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 175,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1128.035,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1347.2,
+        "adversarialGap": 0.19428918428949452,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/26/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/26/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/26.json"
+    },
+    {
+      "ordinal": 27,
+      "programId": "6250a6e4-f2e2-4386-9ad0-083a491ea302",
+      "programShort": "6250a6e4",
+      "codeId": "8e209b5a-26_07_12-13_48_06",
+      "parentId": "10ecca7e-b08d-4734-a445-0f0d3ad86e04",
+      "parentOrdinal": 24,
+      "rootId": "6db6bc21-d0ce-479d-9f4f-d209a3634699",
+      "rootStrategy": "maze_with_plazas",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 176,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1114.565,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1182.125,
+        "adversarialGap": 0.06061557648051028,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/27/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/27/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/27.json"
+    },
+    {
+      "ordinal": 28,
+      "programId": "a17f8d3e-c0f5-4128-9ff9-c5a0f51b8b3a",
+      "programShort": "a17f8d3e",
+      "codeId": "5a57a52c-26_07_12-13_58_35",
+      "parentId": "a0f09643-58b2-4044-a1c5-9816875bc6fd",
+      "parentOrdinal": 15,
+      "rootId": "a0f09643-58b2-4044-a1c5-9816875bc6fd",
+      "rootStrategy": "voronoi_territories",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 177,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1006.17,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1086.53,
+        "adversarialGap": 0.0798672192571832,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/28/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/28/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/28.json"
+    },
+    {
+      "ordinal": 29,
+      "programId": "e9f902a1-bb45-4b04-82f4-2d6d871ac7cb",
+      "programShort": "e9f902a1",
+      "codeId": "57615748-26_07_12-14_08_22",
+      "parentId": "70241992-bc6f-4fe8-b92a-b17eb0d8b2f4",
+      "parentOrdinal": 20,
+      "rootId": "5c85432f-23bd-44ea-a167-5171f14a4cf9",
+      "rootStrategy": "diagonal_lattice",
+      "family": "Warehouse / lattice",
+      "familyLabel": "Warehouse",
+      "familyColor": "#D99A13",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "Connected",
+      "iterationFound": 178,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": false,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.9893274212250354,
+        "expertCsr": null,
+        "expertIsr": null,
+        "expertSoc": null,
+        "policyCsr": null,
+        "policyIsr": null,
+        "policySoc": null,
+        "adversarialGap": null,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/29/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/29/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/29.json"
+    },
+    {
+      "ordinal": 30,
+      "programId": "fab10c94-7671-4285-bbd5-dbb327e05118",
+      "programShort": "fab10c94",
+      "codeId": "50a77960-26_07_12-14_20_26",
+      "parentId": "24ebec19-27ad-464c-af12-4251c065c6c9",
+      "parentOrdinal": 13,
+      "rootId": "24ebec19-27ad-464c-af12-4251c065c6c9",
+      "rootStrategy": "random_generator",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 179,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1187.255,
+        "policyCsr": 0.995,
+        "policyIsr": 0.99953125,
+        "policySoc": 1483.42,
+        "adversarialGap": 0.2549223214736935,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/30/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/30/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/30.json"
+    },
+    {
+      "ordinal": 31,
+      "programId": "d9f1ed18-cd75-4955-b643-fd37b16c069c",
+      "programShort": "d9f1ed18",
+      "codeId": "1eff0e31-26_07_12-14_31_08",
+      "parentId": "e5960867-5cdb-4671-9b36-640191f5171f",
+      "parentOrdinal": 14,
+      "rootId": "e5960867-5cdb-4671-9b36-640191f5171f",
+      "rootStrategy": "river_crossings",
+      "family": "Rings / rivers",
+      "familyLabel": "Rings",
+      "familyColor": "#00A6B8",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 180,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 728.77,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 768.9,
+        "adversarialGap": 0.05506538414040094,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/31/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/31/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/31.json"
+    },
+    {
+      "ordinal": 32,
+      "programId": "36b29a76-63db-49cd-84dd-c8a5e299ff23",
+      "programShort": "36b29a76",
+      "codeId": "28a54144-26_07_12-14_41_44",
+      "parentId": "d2055588-0e5c-4f24-b0c0-2084d72750f1",
+      "parentOrdinal": 6,
+      "rootId": "d2055588-0e5c-4f24-b0c0-2084d72750f1",
+      "rootStrategy": "fractal_maze",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 181,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.9659911604218527,
+        "expertCsr": 0.995,
+        "expertIsr": 1.0,
+        "expertSoc": 2288.592964824121,
+        "policyCsr": 0.995,
+        "policyIsr": 0.99953125,
+        "policySoc": 2905.93,
+        "adversarialGap": 0.2702139797828424,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/32/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/32/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/32.json"
+    },
+    {
+      "ordinal": 33,
+      "programId": "59ae3c9b-bf39-4e41-ba2d-b60c6a9d9254",
+      "programShort": "59ae3c9b",
+      "codeId": "e487eec1-26_07_12-14_54_20",
+      "parentId": "4a953ced-9b9f-46bd-b97e-c7d35a0ef3da",
+      "parentOrdinal": 22,
+      "rootId": "298a598a-ce34-4fe3-97fe-2a741f151a4c",
+      "rootStrategy": "nested_districts",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 182,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.9826546396882057,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1404.24,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1597.615,
+        "adversarialGap": 0.1377079416623939,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/33/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/33/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/33.json"
+    },
+    {
+      "ordinal": 34,
+      "programId": "25987156-e54b-417a-9760-1f1e73dbfce2",
+      "programShort": "25987156",
+      "codeId": "79b90dcc-26_07_12-15_05_05",
+      "parentId": "a17f8d3e-c0f5-4128-9ff9-c5a0f51b8b3a",
+      "parentOrdinal": 28,
+      "rootId": "a0f09643-58b2-4044-a1c5-9816875bc6fd",
+      "rootStrategy": "voronoi_territories",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 183,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.9678366601526821,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1171.67,
+        "policyCsr": 0.93,
+        "policyIsr": 0.99296875,
+        "policySoc": 1425.705,
+        "adversarialGap": 0.29384571140978244,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/34/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/34/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/34.json"
+    },
+    {
+      "ordinal": 35,
+      "programId": "e4f9145c-98f2-4d6e-a448-96f18b82c5d1",
+      "programShort": "e4f9145c",
+      "codeId": "636af718-26_07_12-15_16_45",
+      "parentId": "10ecca7e-b08d-4734-a445-0f0d3ad86e04",
+      "parentOrdinal": 24,
+      "rootId": "6db6bc21-d0ce-479d-9f4f-d209a3634699",
+      "rootStrategy": "maze_with_plazas",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 184,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.920599551935381,
+        "expertCsr": 0.995,
+        "expertIsr": 1.0,
+        "expertSoc": 2275.613065326633,
+        "policyCsr": 0.995,
+        "policyIsr": 0.9996875,
+        "policySoc": 2786.385,
+        "adversarialGap": 0.22476715024610974,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/35/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/35/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/35.json"
+    },
+    {
+      "ordinal": 36,
+      "programId": "558f8752-5969-4c3f-8ca9-3fe9da49f602",
+      "programShort": "558f8752",
+      "codeId": "0dd81a37-26_07_12-15_28_42",
+      "parentId": "a0f09643-58b2-4044-a1c5-9816875bc6fd",
+      "parentOrdinal": 15,
+      "rootId": "a0f09643-58b2-4044-a1c5-9816875bc6fd",
+      "rootStrategy": "voronoi_territories",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 185,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.9730963201155177,
+        "expertCsr": 0.99,
+        "expertIsr": 1.0,
+        "expertSoc": 1406.5555555555557,
+        "policyCsr": 0.955,
+        "policyIsr": 0.99515625,
+        "policySoc": 1741.285,
+        "adversarialGap": 0.2778218683347816,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/36/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/36/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/36.json"
+    },
+    {
+      "ordinal": 37,
+      "programId": "cc8cb8f1-548b-4dc9-b6a0-63ccf29f12e4",
+      "programShort": "cc8cb8f1",
+      "codeId": "46fd668e-26_07_12-15_40_34",
+      "parentId": "59ae3c9b-bf39-4e41-ba2d-b60c6a9d9254",
+      "parentOrdinal": 33,
+      "rootId": "298a598a-ce34-4fe3-97fe-2a741f151a4c",
+      "rootStrategy": "nested_districts",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 186,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1118.435,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1275.405,
+        "adversarialGap": 0.1403478968379924,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/37/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/37/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/37.json"
+    },
+    {
+      "ordinal": 38,
+      "programId": "e8c590a1-e032-4ad6-80d1-87b42d1a1b5a",
+      "programShort": "e8c590a1",
+      "codeId": "e3886954-26_07_12-15_50_06",
+      "parentId": "70241992-bc6f-4fe8-b92a-b17eb0d8b2f4",
+      "parentOrdinal": 20,
+      "rootId": "5c85432f-23bd-44ea-a167-5171f14a4cf9",
+      "rootStrategy": "diagonal_lattice",
+      "family": "Warehouse / lattice",
+      "familyLabel": "Warehouse",
+      "familyColor": "#D99A13",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 187,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.9008248347012094,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1222.345,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1494.15,
+        "adversarialGap": 0.22236357165939244,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/38/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/38/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/38.json"
+    },
+    {
+      "ordinal": 39,
+      "programId": "bf8a0113-1e0d-49e0-a395-62c64de08feb",
+      "programShort": "bf8a0113",
+      "codeId": "0a96eeba-26_07_12-16_00_54",
+      "parentId": "be5a4845-2b81-4a11-bb9e-f732a2347903",
+      "parentOrdinal": 7,
+      "rootId": "be5a4845-2b81-4a11-bb9e-f732a2347903",
+      "rootStrategy": "house_generator",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "Finetuned",
+      "iterationFound": 188,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.93,
+        "expertIsr": 1.0,
+        "expertSoc": 1600.010752688172,
+        "policyCsr": 0.795,
+        "policyIsr": 0.96421875,
+        "policySoc": 3015.175,
+        "adversarialGap": 1.0552529605395797,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": -1.109456674305638,
+        "projectedCumulativeReduction": 21.077357505066974
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/39/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/39/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/39.json"
+    },
+    {
+      "ordinal": 40,
+      "programId": "19760389-3fa2-4acd-b0dc-e42669cc83d6",
+      "programShort": "19760389",
+      "codeId": "e541fb03-26_07_13-01_20_09",
+      "parentId": "6250a6e4-f2e2-4386-9ad0-083a491ea302",
+      "parentOrdinal": 27,
+      "rootId": "6db6bc21-d0ce-479d-9f4f-d209a3634699",
+      "rootStrategy": "maze_with_plazas",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 189,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1591.265,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1757.08,
+        "adversarialGap": 0.10420325967076496,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/40/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/40/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/40.json"
+    },
+    {
+      "ordinal": 41,
+      "programId": "27c164ce-b3af-4ebc-bf04-6430424d964e",
+      "programShort": "27c164ce",
+      "codeId": "2727bcab-26_07_13-01_30_36",
+      "parentId": "11c42021-53db-41ae-b81c-232aa26b30fa",
+      "parentOrdinal": 23,
+      "rootId": "f5db0cae-68b7-40e0-8cc3-0fdada5d9094",
+      "rootStrategy": "perlin_islands",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "Finetuned",
+      "iterationFound": 190,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.95,
+        "expertIsr": 1.0,
+        "expertSoc": 1585.9789473684211,
+        "policyCsr": 0.78,
+        "policyIsr": 0.96640625,
+        "policySoc": 2715.315,
+        "adversarialGap": 0.9156688090702736,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": -0.18803006020719093,
+        "projectedCumulativeReduction": 21.796592140893956
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/41/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/41/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/41.json"
+    },
+    {
+      "ordinal": 42,
+      "programId": "4c7e91ca-2d30-4dfc-b567-ca48baf26d43",
+      "programShort": "4c7e91ca",
+      "codeId": "c350ea5e-26_07_13-10_50_39",
+      "parentId": "bf8a0113-1e0d-49e0-a395-62c64de08feb",
+      "parentOrdinal": 39,
+      "rootId": "be5a4845-2b81-4a11-bb9e-f732a2347903",
+      "rootStrategy": "house_generator",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 192,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 664.845,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 714.865,
+        "adversarialGap": 0.07523558122569919,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/42/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/42/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/42.json"
+    },
+    {
+      "ordinal": 43,
+      "programId": "28830b55-cde1-4ac5-8fbc-789c9d8759e6",
+      "programShort": "28830b55",
+      "codeId": "6cd3df3c-26_07_13-11_00_13",
+      "parentId": "97015a14-aa3f-45c7-8985-0083e92e847d",
+      "parentOrdinal": 16,
+      "rootId": "97015a14-aa3f-45c7-8985-0083e92e847d",
+      "rootStrategy": "warehouse_generator",
+      "family": "Warehouse / lattice",
+      "familyLabel": "Warehouse",
+      "familyColor": "#D99A13",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 193,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 765.575,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 928.015,
+        "adversarialGap": 0.2121803872905985,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/43/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/43/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/43.json"
+    },
+    {
+      "ordinal": 44,
+      "programId": "20ff5cd3-4c49-4015-9747-a9dc9abc932d",
+      "programShort": "20ff5cd3",
+      "codeId": "3bb61303-26_07_13-11_10_37",
+      "parentId": "28830b55-cde1-4ac5-8fbc-789c9d8759e6",
+      "parentOrdinal": 43,
+      "rootId": "97015a14-aa3f-45c7-8985-0083e92e847d",
+      "rootStrategy": "warehouse_generator",
+      "family": "Warehouse / lattice",
+      "familyLabel": "Warehouse",
+      "familyColor": "#D99A13",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 194,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1043.005,
+        "policyCsr": 0.99,
+        "policyIsr": 0.999375,
+        "policySoc": 1306.515,
+        "adversarialGap": 0.26327000170181347,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/44/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/44/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/44.json"
+    },
+    {
+      "ordinal": 45,
+      "programId": "6546b1e6-134d-4403-a950-a8c6cdcccf46",
+      "programShort": "6546b1e6",
+      "codeId": "fc7c40a4-26_07_13-11_21_39",
+      "parentId": "59ae3c9b-bf39-4e41-ba2d-b60c6a9d9254",
+      "parentOrdinal": 33,
+      "rootId": "298a598a-ce34-4fe3-97fe-2a741f151a4c",
+      "rootStrategy": "nested_districts",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 195,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1118.155,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1295.27,
+        "adversarialGap": 0.15839932746354488,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/45/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/45/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/45.json"
+    },
+    {
+      "ordinal": 46,
+      "programId": "e8f009f8-990f-4bb0-94ad-3c8e1a8383a3",
+      "programShort": "e8f009f8",
+      "codeId": "675025cf-26_07_13-11_32_24",
+      "parentId": "24ebec19-27ad-464c-af12-4251c065c6c9",
+      "parentOrdinal": 13,
+      "rootId": "24ebec19-27ad-464c-af12-4251c065c6c9",
+      "rootStrategy": "random_generator",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "Finetuned",
+      "iterationFound": 196,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.93,
+        "expertIsr": 1.0,
+        "expertSoc": 1641.0860215053763,
+        "policyCsr": 0.815,
+        "policyIsr": 0.965,
+        "policySoc": 3013.8,
+        "adversarialGap": 0.9864668033887869,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": -0.23740700554442232,
+        "projectedCumulativeReduction": 21.758050157458175
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/46/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/46/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/46.json"
+    },
+    {
+      "ordinal": 47,
+      "programId": "7105361c-7102-4747-ba79-c5823a40145e",
+      "programShort": "7105361c",
+      "codeId": "6a376bb5-26_07_13-20_51_23",
+      "parentId": "e4f9145c-98f2-4d6e-a448-96f18b82c5d1",
+      "parentOrdinal": 35,
+      "rootId": "6db6bc21-d0ce-479d-9f4f-d209a3634699",
+      "rootStrategy": "maze_with_plazas",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 197,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.941067441215393,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 2080.825,
+        "policyCsr": 0.995,
+        "policyIsr": 0.99953125,
+        "policySoc": 2511.84,
+        "adversarialGap": 0.2126053424573188,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/47/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/47/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/47.json"
+    },
+    {
+      "ordinal": 48,
+      "programId": "ce3e5803-b521-4361-8559-ed770481745b",
+      "programShort": "ce3e5803",
+      "codeId": "d973ed32-26_07_13-21_03_07",
+      "parentId": "de4ffa88-1715-45f1-98cd-3243f7294a52",
+      "parentOrdinal": 26,
+      "rootId": "5c85432f-23bd-44ea-a167-5171f14a4cf9",
+      "rootStrategy": "diagonal_lattice",
+      "family": "Warehouse / lattice",
+      "familyLabel": "Warehouse",
+      "familyColor": "#D99A13",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 198,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 974.83,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1125.535,
+        "adversarialGap": 0.15459618600166186,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/48/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/48/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/48.json"
+    },
+    {
+      "ordinal": 49,
+      "programId": "14592631-ffd5-4ad7-8b49-97f0deb8c936",
+      "programShort": "14592631",
+      "codeId": "b44e2950-26_07_13-21_13_39",
+      "parentId": "36b29a76-63db-49cd-84dd-c8a5e299ff23",
+      "parentOrdinal": 32,
+      "rootId": "d2055588-0e5c-4f24-b0c0-2084d72750f1",
+      "rootStrategy": "fractal_maze",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "Finetuned",
+      "iterationFound": 199,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.5027950163937509,
+        "expertCsr": 0.98,
+        "expertIsr": 1.0,
+        "expertSoc": 2388.8367346938776,
+        "policyCsr": 0.9,
+        "policyIsr": 0.9903125,
+        "policySoc": 3149.02,
+        "adversarialGap": 0.4079106980384953,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": -2.354651568777342,
+        "projectedCumulativeReduction": 20.105400234942707
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/49/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/49/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/49.json"
+    },
+    {
+      "ordinal": 50,
+      "programId": "20acbc28-cc2d-41d3-b6cf-e43eddb82e8b",
+      "programShort": "20acbc28",
+      "codeId": "30badc8e-26_07_14-06_33_04",
+      "parentId": "fab10c94-7671-4285-bbd5-dbb327e05118",
+      "parentOrdinal": 30,
+      "rootId": "24ebec19-27ad-464c-af12-4251c065c6c9",
+      "rootStrategy": "random_generator",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 200,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1681.94,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 2076.3,
+        "adversarialGap": 0.2344673412844692,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/50/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/50/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/50.json"
+    },
+    {
+      "ordinal": 51,
+      "programId": "5ece94c2-2123-4ebf-a9a0-2e84be2516fc",
+      "programShort": "5ece94c2",
+      "codeId": "1376b94f-26_07_14-06_45_17",
+      "parentId": "1db445ba-303c-487c-ad55-5f81068835c1",
+      "parentOrdinal": 25,
+      "rootId": "6db6bc21-d0ce-479d-9f4f-d209a3634699",
+      "rootStrategy": "maze_with_plazas",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 201,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1451.59,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1694.14,
+        "adversarialGap": 0.16709263635048477,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/51/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/51/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/51.json"
+    },
+    {
+      "ordinal": 52,
+      "programId": "28c8ce72-aea0-4360-a23b-9159a9524b1f",
+      "programShort": "28c8ce72",
+      "codeId": "f47c1757-26_07_14-06_56_07",
+      "parentId": "4a953ced-9b9f-46bd-b97e-c7d35a0ef3da",
+      "parentOrdinal": 22,
+      "rootId": "298a598a-ce34-4fe3-97fe-2a741f151a4c",
+      "rootStrategy": "nested_districts",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 202,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1186.48,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1375.26,
+        "adversarialGap": 0.15910929809183463,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/52/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/52/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/52.json"
+    },
+    {
+      "ordinal": 53,
+      "programId": "bb92ee72-36b2-47a0-986e-0e64a686dcfd",
+      "programShort": "bb92ee72",
+      "codeId": "3acf9841-26_07_14-07_06_46",
+      "parentId": "e9f902a1-bb45-4b04-82f4-2d6d871ac7cb",
+      "parentOrdinal": 29,
+      "rootId": "5c85432f-23bd-44ea-a167-5171f14a4cf9",
+      "rootStrategy": "diagonal_lattice",
+      "family": "Warehouse / lattice",
+      "familyLabel": "Warehouse",
+      "familyColor": "#D99A13",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "Connected",
+      "iterationFound": 203,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": false,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": null,
+        "expertIsr": null,
+        "expertSoc": null,
+        "policyCsr": null,
+        "policyIsr": null,
+        "policySoc": null,
+        "adversarialGap": null,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/53/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/53/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/53.json"
+    },
+    {
+      "ordinal": 54,
+      "programId": "6d6fbbc3-de72-4848-a7eb-1d163c726c5b",
+      "programShort": "6d6fbbc3",
+      "codeId": "b93da08d-26_07_14-07_18_16",
+      "parentId": "4a953ced-9b9f-46bd-b97e-c7d35a0ef3da",
+      "parentOrdinal": 22,
+      "rootId": "298a598a-ce34-4fe3-97fe-2a741f151a4c",
+      "rootStrategy": "nested_districts",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 204,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.9438501626331558,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1548.8,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1796.7,
+        "adversarialGap": 0.16005940082644635,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/54/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/54/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/54.json"
+    },
+    {
+      "ordinal": 55,
+      "programId": "ca0f807e-1b11-49e2-894d-722b8cd7b2c5",
+      "programShort": "ca0f807e",
+      "codeId": "55e87d01-26_07_14-07_28_58",
+      "parentId": "6546b1e6-134d-4403-a950-a8c6cdcccf46",
+      "parentOrdinal": 45,
+      "rootId": "298a598a-ce34-4fe3-97fe-2a741f151a4c",
+      "rootStrategy": "nested_districts",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "random",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 205,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.9045669068957438,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1273.685,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1443.42,
+        "adversarialGap": 0.13326293392793362,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/55/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/55/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/55.json"
+    },
+    {
+      "ordinal": 56,
+      "programId": "03f67170-8195-4fc3-8c84-aa0cf86a7a0e",
+      "programShort": "03f67170",
+      "codeId": "c6122251-26_07_14-07_40_37",
+      "parentId": "10ecca7e-b08d-4734-a445-0f0d3ad86e04",
+      "parentOrdinal": 24,
+      "rootId": "6db6bc21-d0ce-479d-9f4f-d209a3634699",
+      "rootStrategy": "maze_with_plazas",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "elite",
+      "mutationMode": "DIVERGE",
+      "stage": "LaCAM",
+      "iterationFound": 206,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1088.395,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1157.705,
+        "adversarialGap": 0.06368092466429921,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/56/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/56/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/56.json"
+    },
+    {
+      "ordinal": 57,
+      "programId": "a49b9554-bd1c-4bd7-8ac2-8a00b7451eff",
+      "programShort": "a49b9554",
+      "codeId": "b29c098d-26_07_14-07_51_31",
+      "parentId": "e8f009f8-990f-4bb0-94ad-3c8e1a8383a3",
+      "parentOrdinal": 46,
+      "rootId": "24ebec19-27ad-464c-af12-4251c065c6c9",
+      "rootStrategy": "random_generator",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "elite",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 207,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 774.17,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 930.225,
+        "adversarialGap": 0.20157717297234468,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/57/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/57/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/57.json"
+    },
+    {
+      "ordinal": 58,
+      "programId": "404e81e0-314c-40d3-8261-509cd6797b32",
+      "programShort": "404e81e0",
+      "codeId": "d9e9aed0-26_07_14-08_01_11",
+      "parentId": "bf8a0113-1e0d-49e0-a395-62c64de08feb",
+      "parentOrdinal": 39,
+      "rootId": "be5a4845-2b81-4a11-bb9e-f732a2347903",
+      "rootStrategy": "house_generator",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "elite",
+      "mutationMode": "REFINE",
+      "stage": "LaCAM",
+      "iterationFound": 208,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 767.35,
+        "policyCsr": 0.995,
+        "policyIsr": 0.99953125,
+        "policySoc": 818.075,
+        "adversarialGap": 0.07157287458460942,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/58/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/58/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/58.json"
+    },
+    {
+      "ordinal": 59,
+      "programId": "94eaa31b-bb5c-4a45-80a2-8ed38685481e",
+      "programShort": "94eaa31b",
+      "codeId": "d35f2284-26_07_14-08_11_34",
+      "parentId": "27c164ce-b3af-4ebc-bf04-6430424d964e",
+      "parentOrdinal": 41,
+      "rootId": "f5db0cae-68b7-40e0-8cc3-0fdada5d9094",
+      "rootStrategy": "perlin_islands",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "elite",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 209,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 798.915,
+        "policyCsr": 0.99,
+        "policyIsr": 0.999375,
+        "policySoc": 866.225,
+        "adversarialGap": 0.09487676645825908,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/59/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/59/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/59.json"
+    },
+    {
+      "ordinal": 60,
+      "programId": "840fd26f-c6f6-48ee-8819-9f46b0a9173d",
+      "programShort": "840fd26f",
+      "codeId": "18e3d5de-26_07_14-08_22_35",
+      "parentId": "11c42021-53db-41ae-b81c-232aa26b30fa",
+      "parentOrdinal": 23,
+      "rootId": "f5db0cae-68b7-40e0-8cc3-0fdada5d9094",
+      "rootStrategy": "perlin_islands",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "elite",
+      "mutationMode": "unlabeled",
+      "stage": "Positive",
+      "iterationFound": 210,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": true,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.935,
+        "expertIsr": 1.0,
+        "expertSoc": 1626.9251336898396,
+        "policyCsr": 0.875,
+        "policyIsr": 0.97375,
+        "policySoc": 2620.34,
+        "adversarialGap": 0.6968588385622957,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": 0.15185710758091023,
+        "projectedCumulativeReduction": 22.061896636776712
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/60/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/60/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/60.json"
+    },
+    {
+      "ordinal": 61,
+      "programId": "070bcbe9-d454-4e27-a7d0-ce809fe26987",
+      "programShort": "070bcbe9",
+      "codeId": "e085f93b-26_07_14-17_41_34",
+      "parentId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "parentOrdinal": 3,
+      "rootId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "rootStrategy": "corridors_rooms",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "elite",
+      "mutationMode": "REFINE",
+      "stage": "Positive",
+      "iterationFound": 211,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": true,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.995,
+        "expertIsr": 1.0,
+        "expertSoc": 1739.7386934673366,
+        "policyCsr": 0.98,
+        "policyIsr": 0.99546875,
+        "policySoc": 2589.49,
+        "adversarialGap": 0.5079674213189758,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": 0.40203490519959667,
+        "projectedCumulativeReduction": 22.257177014409756
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/61/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/61/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/61.json"
+    },
+    {
+      "ordinal": 62,
+      "programId": "369ae080-ef5e-467f-9024-60ae2aaae432",
+      "programShort": "369ae080",
+      "codeId": "e60cb459-26_07_15-03_03_05",
+      "parentId": "fab10c94-7671-4285-bbd5-dbb327e05118",
+      "parentOrdinal": 30,
+      "rootId": "24ebec19-27ad-464c-af12-4251c065c6c9",
+      "rootStrategy": "random_generator",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "elite",
+      "mutationMode": "DIVERGE",
+      "stage": "LaCAM",
+      "iterationFound": 212,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 847.76,
+        "policyCsr": 0.995,
+        "policyIsr": 0.9990625,
+        "policySoc": 1036.425,
+        "adversarialGap": 0.22848279583844483,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/62/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/62/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/62.json"
+    },
+    {
+      "ordinal": 63,
+      "programId": "f1a09748-29ab-4ddf-8d8b-945297eb0ca1",
+      "programShort": "f1a09748",
+      "codeId": "531d2786-26_07_15-03_14_31",
+      "parentId": "e8f009f8-990f-4bb0-94ad-3c8e1a8383a3",
+      "parentOrdinal": 46,
+      "rootId": "24ebec19-27ad-464c-af12-4251c065c6c9",
+      "rootStrategy": "random_generator",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "elite",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 213,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 782.665,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 914.075,
+        "adversarialGap": 0.16790069825532009,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/63/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/63/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/63.json"
+    },
+    {
+      "ordinal": 64,
+      "programId": "f1d3ef2c-995e-4241-8072-4c30165e1684",
+      "programShort": "f1d3ef2c",
+      "codeId": "445acd3f-26_07_15-03_24_30",
+      "parentId": "20acbc28-cc2d-41d3-b6cf-e43eddb82e8b",
+      "parentOrdinal": 50,
+      "rootId": "24ebec19-27ad-464c-af12-4251c065c6c9",
+      "rootStrategy": "random_generator",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "elite",
+      "mutationMode": "DIVERGE",
+      "stage": "LaCAM",
+      "iterationFound": 214,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 681.485,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 734.805,
+        "adversarialGap": 0.07824090038665552,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/64/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/64/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/64.json"
+    },
+    {
+      "ordinal": 65,
+      "programId": "7df82e70-ce52-419d-b3ed-88cdd6d663b4",
+      "programShort": "7df82e70",
+      "codeId": "f1b88aeb-26_07_15-03_35_41",
+      "parentId": "e8f009f8-990f-4bb0-94ad-3c8e1a8383a3",
+      "parentOrdinal": 46,
+      "rootId": "24ebec19-27ad-464c-af12-4251c065c6c9",
+      "rootStrategy": "random_generator",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "elite",
+      "mutationMode": "unlabeled",
+      "stage": "LaCAM",
+      "iterationFound": 215,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 804.575,
+        "policyCsr": 0.995,
+        "policyIsr": 0.99953125,
+        "policySoc": 988.525,
+        "adversarialGap": 0.23409877206133667,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/65/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/65/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/65.json"
+    },
+    {
+      "ordinal": 66,
+      "programId": "94c55d90-583b-4311-b9c7-0a5338fafcea",
+      "programShort": "94c55d90",
+      "codeId": "12df272e-26_07_15-03_46_13",
+      "parentId": "11c42021-53db-41ae-b81c-232aa26b30fa",
+      "parentOrdinal": 23,
+      "rootId": "f5db0cae-68b7-40e0-8cc3-0fdada5d9094",
+      "rootStrategy": "perlin_islands",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "elite",
+      "mutationMode": "unlabeled",
+      "stage": "Finetuned",
+      "iterationFound": 217,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.955,
+        "expertIsr": 1.0,
+        "expertSoc": 1526.4712041884816,
+        "policyCsr": 0.91,
+        "policyIsr": 0.98375,
+        "policySoc": 2288.73,
+        "adversarialGap": 0.5606100886279137,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": -0.4938142189925217,
+        "projectedCumulativeReduction": 21.5579073072669
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/66/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/66/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/66.json"
+    },
+    {
+      "ordinal": 67,
+      "programId": "31eac090-8f2b-475c-9779-38dc47cde819",
+      "programShort": "31eac090",
+      "codeId": "ed925c98-26_07_15-13_04_09",
+      "parentId": "d2055588-0e5c-4f24-b0c0-2084d72750f1",
+      "parentOrdinal": 6,
+      "rootId": "d2055588-0e5c-4f24-b0c0-2084d72750f1",
+      "rootStrategy": "fractal_maze",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "elite",
+      "mutationMode": "DIVERGE",
+      "stage": "LaCAM",
+      "iterationFound": 218,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1169.38,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1336.76,
+        "adversarialGap": 0.14313567873574018,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/67/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/67/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/67.json"
+    },
+    {
+      "ordinal": 68,
+      "programId": "648788b1-80e5-4998-96fd-8f291054c311",
+      "programShort": "648788b1",
+      "codeId": "9f65492c-26_07_15-13_15_17",
+      "parentId": "14592631-ffd5-4ad7-8b49-97f0deb8c936",
+      "parentOrdinal": 49,
+      "rootId": "d2055588-0e5c-4f24-b0c0-2084d72750f1",
+      "rootStrategy": "fractal_maze",
+      "family": "Mazes / tunnels",
+      "familyLabel": "Mazes",
+      "familyColor": "#DF4F98",
+      "phase": "elite",
+      "mutationMode": "DIVERGE",
+      "stage": "LaCAM",
+      "iterationFound": 219,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 844.76,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 907.955,
+        "adversarialGap": 0.07480822955632375,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/68/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/68/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/68.json"
+    },
+    {
+      "ordinal": 69,
+      "programId": "6ff483f5-509c-4489-ba53-cad12ab53fe8",
+      "programShort": "6ff483f5",
+      "codeId": "94a5598a-26_07_15-13_26_04",
+      "parentId": "11c42021-53db-41ae-b81c-232aa26b30fa",
+      "parentOrdinal": 23,
+      "rootId": "f5db0cae-68b7-40e0-8cc3-0fdada5d9094",
+      "rootStrategy": "perlin_islands",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "elite",
+      "mutationMode": "unlabeled",
+      "stage": "Finetuned",
+      "iterationFound": 220,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.92,
+        "expertIsr": 1.0,
+        "expertSoc": 1734.5815217391305,
+        "policyCsr": 0.825,
+        "policyIsr": 0.95875,
+        "policySoc": 3109.305,
+        "adversarialGap": 0.9287889847820705,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": -1.188642393270762,
+        "projectedCumulativeReduction": 21.015547795133315
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/69/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/69/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/69.json"
+    },
+    {
+      "ordinal": 70,
+      "programId": "79525059-f283-4268-b198-dd6966c7611d",
+      "programShort": "79525059",
+      "codeId": null,
+      "parentId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "parentOrdinal": 3,
+      "rootId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "rootStrategy": "corridors_rooms",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "champion",
+      "mutationMode": "DIVERGE",
+      "stage": "Invalid",
+      "iterationFound": 221,
+      "flags": {
+        "valid": false,
+        "connected": false,
+        "expertSolved": false,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": null,
+        "expertCsr": null,
+        "expertIsr": null,
+        "expertSoc": null,
+        "policyCsr": null,
+        "policyIsr": null,
+        "policySoc": null,
+        "adversarialGap": null,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [],
+      "detailPath": "data/evolution/programs/70.json"
+    },
+    {
+      "ordinal": 71,
+      "programId": "dc43619a-e3d2-49f4-8942-c93ebdf07786",
+      "programShort": "dc43619a",
+      "codeId": "553abfc2-26_07_15-22_47_29",
+      "parentId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "parentOrdinal": 3,
+      "rootId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "rootStrategy": "corridors_rooms",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "champion",
+      "mutationMode": "DIVERGE",
+      "stage": "LaCAM",
+      "iterationFound": 222,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 915.915,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1005.555,
+        "adversarialGap": 0.09786934377098311,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/71/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/71/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/71.json"
+    },
+    {
+      "ordinal": 72,
+      "programId": "6231477c-4be9-4323-8ba8-e4a92065e090",
+      "programShort": "6231477c",
+      "codeId": "45df5436-26_07_15-22_57_01",
+      "parentId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "parentOrdinal": 3,
+      "rootId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "rootStrategy": "corridors_rooms",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "champion",
+      "mutationMode": "REFINE",
+      "stage": "Finetuned",
+      "iterationFound": 223,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.995,
+        "expertIsr": 1.0,
+        "expertSoc": 1739.2361809045226,
+        "policyCsr": 0.99,
+        "policyIsr": 0.99734375,
+        "policySoc": 2573.62,
+        "adversarialGap": 0.4873977757665237,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": -1.1108891741505451,
+        "projectedCumulativeReduction": 21.0762393438499
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/72/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/72/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/72.json"
+    },
+    {
+      "ordinal": 73,
+      "programId": "82deff55-ff76-4a26-9287-63936a4195f5",
+      "programShort": "82deff55",
+      "codeId": "98484edc-26_07_16-08_18_10",
+      "parentId": "840fd26f-c6f6-48ee-8819-9f46b0a9173d",
+      "parentOrdinal": 60,
+      "rootId": "f5db0cae-68b7-40e0-8cc3-0fdada5d9094",
+      "rootStrategy": "perlin_islands",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "champion",
+      "mutationMode": "unlabeled",
+      "stage": "Finetuned",
+      "iterationFound": 224,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.98,
+        "expertIsr": 1.0,
+        "expertSoc": 1020.6071428571429,
+        "policyCsr": 0.93,
+        "policyIsr": 0.99078125,
+        "policySoc": 1383.795,
+        "adversarialGap": 0.4150734583318753,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": -1.0137165357462634,
+        "projectedCumulativeReduction": 21.152089038362387
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/73/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/73/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/73.json"
+    },
+    {
+      "ordinal": 74,
+      "programId": "c24118b5-4da2-4589-9986-ba5dca90c27c",
+      "programShort": "c24118b5",
+      "codeId": "33537abc-26_07_16-17_34_13",
+      "parentId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "parentOrdinal": 3,
+      "rootId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "rootStrategy": "corridors_rooms",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "champion",
+      "mutationMode": "REFINE",
+      "stage": "Finetuned",
+      "iterationFound": 225,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.995,
+        "expertIsr": 1.0,
+        "expertSoc": 1740.2914572864322,
+        "policyCsr": 0.97,
+        "policyIsr": 0.9959375,
+        "policySoc": 2545.47,
+        "adversarialGap": 0.4917312899560518,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": -1.3602639884577443,
+        "projectedCumulativeReduction": 20.881585747992837
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/74/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/74/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/74.json"
+    },
+    {
+      "ordinal": 75,
+      "programId": "ce8b4ba3-c8e5-44b1-ab71-4270f98836e2",
+      "programShort": "ce8b4ba3",
+      "codeId": null,
+      "parentId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "parentOrdinal": 3,
+      "rootId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "rootStrategy": "corridors_rooms",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "champion",
+      "mutationMode": "DIVERGE",
+      "stage": "Invalid",
+      "iterationFound": 226,
+      "flags": {
+        "valid": false,
+        "connected": false,
+        "expertSolved": false,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": null,
+        "expertCsr": null,
+        "expertIsr": null,
+        "expertSoc": null,
+        "policyCsr": null,
+        "policyIsr": null,
+        "policySoc": null,
+        "adversarialGap": null,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [],
+      "detailPath": "data/evolution/programs/75.json"
+    },
+    {
+      "ordinal": 76,
+      "programId": "c90d7c73-22b4-4a2d-807e-3a25791462be",
+      "programShort": "c90d7c73",
+      "codeId": "5ee00e62-26_07_17-02_57_03",
+      "parentId": "840fd26f-c6f6-48ee-8819-9f46b0a9173d",
+      "parentOrdinal": 60,
+      "rootId": "f5db0cae-68b7-40e0-8cc3-0fdada5d9094",
+      "rootStrategy": "perlin_islands",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "champion",
+      "mutationMode": "unlabeled",
+      "stage": "Finetuned",
+      "iterationFound": 227,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.935,
+        "expertIsr": 1.0,
+        "expertSoc": 1252.957219251337,
+        "policyCsr": 0.895,
+        "policyIsr": 0.9765625,
+        "policySoc": 2103.185,
+        "adversarialGap": 0.742014364145999,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": -0.5345509333316905,
+        "projectedCumulativeReduction": 21.52610959765636
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/76/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/76/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/76.json"
+    },
+    {
+      "ordinal": 77,
+      "programId": "e71a99a6-7402-41b5-ada8-a068141d62ab",
+      "programShort": "e71a99a6",
+      "codeId": "6bb43e41-26_07_17-12_13_50",
+      "parentId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "parentOrdinal": 3,
+      "rootId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "rootStrategy": "corridors_rooms",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "champion",
+      "mutationMode": "REFINE",
+      "stage": "Finetuned",
+      "iterationFound": 228,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.995,
+        "expertIsr": 1.0,
+        "expertSoc": 1738.7788944723618,
+        "policyCsr": 0.975,
+        "policyIsr": 0.9953125,
+        "policySoc": 2503.555,
+        "adversarialGap": 0.46452266705826584,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": -1.716695783360705,
+        "projectedCumulativeReduction": 20.6033670724285
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/77/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/77/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/77.json"
+    },
+    {
+      "ordinal": 78,
+      "programId": "1da56601-b535-4d1f-a606-1363b4071064",
+      "programShort": "1da56601",
+      "codeId": "f8ec6ea9-26_07_17-21_34_51",
+      "parentId": "070bcbe9-d454-4e27-a7d0-ce809fe26987",
+      "parentOrdinal": 61,
+      "rootId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "rootStrategy": "corridors_rooms",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "champion",
+      "mutationMode": "unlabeled",
+      "stage": "Finetuned",
+      "iterationFound": 229,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 0.9141461522487617,
+        "expertCsr": 0.995,
+        "expertIsr": 1.0,
+        "expertSoc": 1761.0854271356784,
+        "policyCsr": 0.975,
+        "policyIsr": 0.99734375,
+        "policySoc": 2548.81,
+        "adversarialGap": 0.4699511743271623,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": -0.4744950560452671,
+        "projectedCumulativeReduction": 21.572987196337024
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/78/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/78/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/78.json"
+    },
+    {
+      "ordinal": 79,
+      "programId": "4651c0c6-1a7b-4652-8690-dd93f99c1cce",
+      "programShort": "4651c0c6",
+      "codeId": "14b20701-26_07_18-06_57_02",
+      "parentId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "parentOrdinal": 3,
+      "rootId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "rootStrategy": "corridors_rooms",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "champion",
+      "mutationMode": "DIVERGE",
+      "stage": "LaCAM",
+      "iterationFound": 230,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.995,
+        "expertIsr": 1.0,
+        "expertSoc": 969.1809045226131,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1261.015,
+        "adversarialGap": 0.29611416157248266,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/79/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/79/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/79.json"
+    },
+    {
+      "ordinal": 80,
+      "programId": "69b7ca3d-552f-4799-be5b-b4c7d3524b03",
+      "programShort": "69b7ca3d",
+      "codeId": null,
+      "parentId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "parentOrdinal": 3,
+      "rootId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "rootStrategy": "corridors_rooms",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "champion",
+      "mutationMode": "DIVERGE",
+      "stage": "Invalid",
+      "iterationFound": 231,
+      "flags": {
+        "valid": false,
+        "connected": false,
+        "expertSolved": false,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": null,
+        "expertCsr": null,
+        "expertIsr": null,
+        "expertSoc": null,
+        "policyCsr": null,
+        "policyIsr": null,
+        "policySoc": null,
+        "adversarialGap": null,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [],
+      "detailPath": "data/evolution/programs/80.json"
+    },
+    {
+      "ordinal": 81,
+      "programId": "19c987b8-8544-4143-8287-3283dc1cf066",
+      "programShort": "19c987b8",
+      "codeId": "05208826-26_07_18-07_09_11",
+      "parentId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "parentOrdinal": 3,
+      "rootId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "rootStrategy": "corridors_rooms",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "champion",
+      "mutationMode": "DIVERGE",
+      "stage": "Promoted",
+      "iterationFound": 232,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": true,
+        "promoted": true
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 1.0,
+        "expertIsr": 1.0,
+        "expertSoc": 1275.555,
+        "policyCsr": 1.0,
+        "policyIsr": 1.0,
+        "policySoc": 1715.765,
+        "adversarialGap": 0.34511251964830997,
+        "activeCheckpointReduction": 21.943362084162818,
+        "localSocReduction": 2.0644416490283515,
+        "projectedCumulativeReduction": 23.55479582712862
+      },
+      "promotion": {
+        "number": 3,
+        "verifiedSocBefore": 9105.395932404892,
+        "verifiedSocAfter": 8917.420346467392,
+        "localReduction": 2.0644416490283515,
+        "cumulativeReduction": 23.55479582712862
+      },
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/81/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/81/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/81.json"
+    },
+    {
+      "ordinal": 82,
+      "programId": "0929a67f-72f3-47d2-b4a1-e2f7fc1fd366",
+      "programShort": "0929a67f",
+      "codeId": "2c4c9567-26_07_18-16_27_48",
+      "parentId": "11c42021-53db-41ae-b81c-232aa26b30fa",
+      "parentOrdinal": 23,
+      "rootId": "f5db0cae-68b7-40e0-8cc3-0fdada5d9094",
+      "rootStrategy": "perlin_islands",
+      "family": "Organic / random",
+      "familyLabel": "Random",
+      "familyColor": "#B86B65",
+      "phase": "champion",
+      "mutationMode": "REFINE",
+      "stage": "Finetuned",
+      "iterationFound": 233,
+      "flags": {
+        "valid": true,
+        "connected": true,
+        "expertSolved": true,
+        "gapPassed": true,
+        "finetuned": true,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": 1.0,
+        "expertCsr": 0.93,
+        "expertIsr": 1.0,
+        "expertSoc": 1639.8548387096773,
+        "policyCsr": 0.8,
+        "policyIsr": 0.96890625,
+        "policySoc": 2936.875,
+        "adversarialGap": 0.9520297101066185,
+        "activeCheckpointReduction": 23.55479582712862,
+        "localSocReduction": -1.393152097509439,
+        "projectedCumulativeReduction": 22.489797861748894
+      },
+      "promotion": null,
+      "maps": [
+        {
+          "seed": 1,
+          "src": "assets/evolution/programs/82/seed-1.svg"
+        },
+        {
+          "seed": 4,
+          "src": "assets/evolution/programs/82/seed-4.svg"
+        }
+      ],
+      "detailPath": "data/evolution/programs/82.json"
+    },
+    {
+      "ordinal": 83,
+      "programId": "07d1a2f0-99e6-4200-a2e0-2fc814f73f01",
+      "programShort": "07d1a2f0",
+      "codeId": null,
+      "parentId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "parentOrdinal": 3,
+      "rootId": "06e226b1-7919-476c-9a81-e1670b0918a1",
+      "rootStrategy": "corridors_rooms",
+      "family": "Rooms / districts",
+      "familyLabel": "Rooms",
+      "familyColor": "#277EB6",
+      "phase": "champion",
+      "mutationMode": "DIVERGE",
+      "stage": "Invalid",
+      "iterationFound": 234,
+      "flags": {
+        "valid": false,
+        "connected": false,
+        "expertSolved": false,
+        "gapPassed": false,
+        "finetuned": false,
+        "positive": false,
+        "promoted": false
+      },
+      "metrics": {
+        "connectivity": null,
+        "expertCsr": null,
+        "expertIsr": null,
+        "expertSoc": null,
+        "policyCsr": null,
+        "policyIsr": null,
+        "policySoc": null,
+        "adversarialGap": null,
+        "activeCheckpointReduction": 23.55479582712862,
+        "localSocReduction": null,
+        "projectedCumulativeReduction": null
+      },
+      "promotion": null,
+      "maps": [],
+      "detailPath": "data/evolution/programs/83.json"
+    }
+  ]
+}

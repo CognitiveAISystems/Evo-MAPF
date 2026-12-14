@@ -1,0 +1,253 @@
+{
+  "environment": {
+    "collision_system": "soft",
+    "movement": "4-neighbor-plus-wait",
+    "obs_radius": 5,
+    "observation_type": "MAPF",
+    "on_target": "nothing"
+  },
+  "families": {
+    "dense_maze": {
+      "display_name": "Dense Maze",
+      "extension_agents": [
+        32,
+        64,
+        96,
+        128,
+        160,
+        192,
+        224,
+        256
+      ],
+      "generator": "hmagat_maze",
+      "go_straight": [
+        0.75,
+        0.85
+      ],
+      "min_dist": 10,
+      "original_agents": [
+        32,
+        64,
+        96,
+        128
+      ],
+      "size": [
+        21,
+        21
+      ],
+      "step_limit": 512,
+      "target_density": [
+        0.3,
+        0.4
+      ],
+      "wall_components": [
+        1,
+        8
+      ],
+      "wall_limit_seconds": 60
+    },
+    "dense_room": {
+      "display_name": "Dense Room",
+      "extension_agents": [
+        32,
+        64,
+        96,
+        128,
+        160,
+        192,
+        224,
+        256,
+        288
+      ],
+      "generator": "hmagat_room",
+      "min_dist": 10,
+      "num_cols": 4,
+      "num_rows": 4,
+      "only_centre_obstacles": false,
+      "original_agents": [
+        32,
+        64,
+        96,
+        128
+      ],
+      "room_height": 5,
+      "room_width": 5,
+      "size": [
+        23,
+        23
+      ],
+      "step_limit": 512,
+      "target_density": [
+        0.34,
+        0.42
+      ],
+      "wall_limit_seconds": 60
+    },
+    "dense_warehouse": {
+      "block_extra_space": true,
+      "display_name": "Dense Warehouse",
+      "extension_agents": [
+        32,
+        64,
+        96,
+        128,
+        160,
+        192
+      ],
+      "generator": "hmagat_warehouse",
+      "horizontal_gap": 1,
+      "min_dist": 10,
+      "num_wall_cols": 2,
+      "num_wall_rows": 5,
+      "original_agents": [
+        32,
+        64,
+        96,
+        128
+      ],
+      "side_pad": 3,
+      "size": [
+        16,
+        23
+      ],
+      "step_limit": 512,
+      "vertical_gap": 1,
+      "wall_height": 2,
+      "wall_limit_seconds": 60,
+      "wall_width": 8
+    },
+    "empty_room": {
+      "density_params": [
+        0,
+        0
+      ],
+      "display_name": "Empty Room",
+      "extension_agents": [
+        32,
+        64,
+        96,
+        128,
+        160,
+        192,
+        224,
+        256,
+        288,
+        320,
+        352,
+        384,
+        416
+      ],
+      "generator": "hmagat_room",
+      "min_dist": 10,
+      "num_cols": 4,
+      "num_rows": 4,
+      "only_centre_obstacles": false,
+      "original_agents": [
+        32,
+        64,
+        96,
+        128,
+        160
+      ],
+      "room_height": 5,
+      "room_width": 5,
+      "size": [
+        23,
+        23
+      ],
+      "step_limit": 256,
+      "target_density": [
+        0.19,
+        0.21
+      ],
+      "wall_limit_seconds": 60
+    },
+    "ost003d": {
+      "display_name": "ost003d",
+      "extension_agents": [
+        64,
+        96,
+        128,
+        160,
+        192,
+        224,
+        256,
+        320,
+        384,
+        512
+      ],
+      "generator": "movingai_pogema13",
+      "map_path": "ost003d.map",
+      "min_dist": null,
+      "original_agents": [
+        64,
+        96,
+        128,
+        160,
+        192
+      ],
+      "size": [
+        194,
+        194
+      ],
+      "step_limit": 1024,
+      "wall_limit_seconds": 90
+    },
+    "sparse_maze": {
+      "display_name": "Sparse Maze",
+      "extension_agents": [
+        32,
+        64,
+        96,
+        128,
+        160,
+        192,
+        224,
+        256,
+        288,
+        320
+      ],
+      "generator": "hmagat_maze",
+      "go_straight": [
+        0.75,
+        0.85
+      ],
+      "min_dist": 10,
+      "original_agents": [
+        32,
+        64,
+        96,
+        128,
+        160
+      ],
+      "size": [
+        21,
+        21
+      ],
+      "step_limit": 256,
+      "target_density": [
+        0.08,
+        0.24
+      ],
+      "wall_components": [
+        1,
+        8
+      ],
+      "wall_limit_seconds": 60
+    }
+  },
+  "seed_generation": {
+    "count": 128,
+    "rng": "numpy.default_rng",
+    "seed": 42,
+    "upper_exclusive": 10000000000
+  },
+  "source": {
+    "hmagat_commit": "f664ae816c7f926606c2b22eef2cb8d92878acf3",
+    "hmagat_repo": "https://github.com/proroklab/hmagat",
+    "movingai_archive_sha256": "7dbd4188f607c18211305088bc4e86365c52a554c3866fa99d8cc579a4f17803",
+    "movingai_map_sha256": "2081e15b565f6285eb59308b3626a61843763a0df14756ff5906ab0bb8f34c3d",
+    "movingai_ost003d_url": "https://movingai.com/benchmarks/dao/ost003d.map.zip"
+  },
+  "suite_version": "hmagat_external_source_v1"
+}

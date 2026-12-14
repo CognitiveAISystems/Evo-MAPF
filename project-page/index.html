@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Evo-MAPF uses LLM-guided evolution to discover procedural training distributions for learnable Multi-Agent Path Finding."
+    />
+    <meta
+      name="author"
+      content="Artem Pshenitsyn, Anton Andreychuk, Konstantin Yakovlev, Aleksandr Panov, Alexey Skrynnik"
+    />
+    <meta property="og:title" content="Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding" />
+    <meta
+      property="og:description"
+      content="LLM-guided evolution discovers procedural training distributions that improve a learnable MAPF solver."
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://cognitiveaisystems.github.io/Evo-MAPF/" />
+    <meta property="og:image" content="https://cognitiveaisystems.github.io/Evo-MAPF/assets/brand/share.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Learning Where to Learn. An Evo-MAPF training map with 32 agents." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://cognitiveaisystems.github.io/Evo-MAPF/assets/brand/share.png" />
+    <link rel="icon" type="image/webp" href="%BASE_URL%assets/brand/wizard.webp" />
+    <meta name="theme-color" content="#F7F6F1" />
+    <link rel="preload" as="image" href="%BASE_URL%assets/brand/evo-mapf-v17.webp" />
+    <title>Evo-MAPF | Evolving Training Scenarios for Learnable MAPF</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <main style="max-width: 1200px; margin: 48px auto; padding: 0 24px; font-family: Arial, sans-serif; color: #24343a;">
+        <h1>Learning Where to Learn</h1>
+        <p>Scenario Evolution for Multi-Agent Pathfinding</p>
+        <p>Evo-MAPF evolves the programs that generate training scenarios while keeping the LC-MAPF policy architecture fixed.</p>
+        <h2 id="evaluation">Held-out benchmark</h2>
+        <p>Complete success rose from <strong>86.8% to 95.7%</strong> across 1,120 scenarios per method. Evo-MAPF improved on 14 settings and tied on 21. In Dense Warehouse with 128 agents, it completed 31 of 32 scenarios, compared with 13 of 32 for LC-MAPF.</p>
+        <img
+          src="%BASE_URL%assets/results/main-benchmark-2000.webp"
+          alt="Paper Figure 4 compares complete success, relative SoC and rejected moves for six methods on six held-out maps."
+          width="2000"
+          height="1074"
+          style="display: block; width: 100%; height: auto; margin-top: 24px;"
+        />
+        <h2 id="policy-evidence" style="margin-top: 40px;">Recorded policy comparison</h2>
+        <video
+          controls
+          playsinline
+          poster="%BASE_URL%assets/results/posters/validation-dense_maze-n160-s016-da4cc31052eb.jpg"
+          style="display: block; width: 100%; height: auto; margin-top: 16px;"
+        >
+          <source
+            src="%BASE_URL%assets/results/videos/validation-dense_maze-n160-s016-da4cc31052eb.mp4"
+            type="video/mp4"
+          />
+        </video>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

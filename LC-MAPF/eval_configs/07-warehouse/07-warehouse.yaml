@@ -1,0 +1,84 @@
+environment:
+  name: Environment
+  with_animation: false
+  on_target: nothing
+  max_episode_steps: 512
+  observation_type: MAPF
+  collision_system: soft
+  seed: 0
+  num_agents:
+    grid_search:
+    - 64
+    - 128
+    - 192
+    - 256
+  map_name:
+    grid_search:
+    - warehouse_w12_h1_r6_c4_bg1_hg1_vg2
+    - warehouse_w12_h1_r6_c4_bg1_hg1_vg3
+    - warehouse_w12_h1_r6_c5_bg1_hg1_vg2
+    - warehouse_w12_h1_r6_c5_bg1_hg1_vg3
+    - warehouse_w12_h1_r7_c4_bg1_hg1_vg2
+    - warehouse_w12_h1_r7_c4_bg1_hg1_vg3
+    - warehouse_w12_h1_r7_c5_bg1_hg1_vg2
+    - warehouse_w12_h1_r7_c5_bg1_hg1_vg3
+    - warehouse_w16_h1_r6_c4_bg1_hg1_vg2
+    - warehouse_w16_h1_r6_c4_bg1_hg1_vg3
+    - warehouse_w16_h1_r6_c5_bg1_hg1_vg2
+    - warehouse_w16_h1_r6_c5_bg1_hg1_vg3
+    - warehouse_w16_h1_r7_c4_bg1_hg1_vg2
+    - warehouse_w16_h1_r7_c4_bg1_hg1_vg3
+    - warehouse_w16_h1_r7_c5_bg1_hg1_vg2
+    - warehouse_w16_h1_r7_c5_bg1_hg1_vg3
+    - warehouse_w8_h1_r6_c4_bg1_hg1_vg3
+    - warehouse_w8_h1_r6_c5_bg1_hg1_vg2
+    - warehouse_w8_h1_r6_c5_bg1_hg1_vg3
+    - warehouse_w8_h1_r7_c4_bg1_hg1_vg2
+    - warehouse_w8_h1_r7_c4_bg1_hg1_vg3
+    - warehouse_w8_h1_r7_c5_bg1_hg1_vg2
+    - warehouse_w8_h1_r7_c5_bg1_hg1_vg3
+algorithms:
+  LC-MAPF:
+    name: LC-MAPF
+    parallel_backend: balanced_dask
+    num_process: 4
+    path_to_weights: weights/ckpt.pt
+results_views:
+  TabularView1:
+    type: tabular
+    drop_keys:
+    - seed
+    - map_name
+    print_results: true
+  07-warehouse-mapf-soc:
+    type: plot
+    x: num_agents
+    y: SoC
+    width: 3
+    height: 2.5
+    line_width: 2
+    use_log_scale_x: false
+    legend_font_size: 8
+    font_size: 8
+    name: Warehouse
+    ticks:
+    - 64
+    - 128
+    - 192
+    - 256
+  07-warehouse-mapf-csr:
+    type: plot
+    x: num_agents
+    y: CSR
+    width: 3
+    height: 2.5
+    line_width: 2
+    use_log_scale_x: false
+    legend_font_size: 8
+    font_size: 8
+    name: Warehouse
+    ticks:
+    - 64
+    - 128
+    - 192
+    - 256

@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "required": ["insights"],
+  "properties": {
+    "insights": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["strategy", "description"],
+        "properties": {
+          "strategy": {
+            "type": "string",
+            "enum": ["imitation", "avoidance", "generalization", "exploration", "refinement"]
+          },
+          "description": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

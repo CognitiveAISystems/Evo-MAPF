@@ -1,0 +1,25 @@
+environment:
+  name: Environment
+  with_animation: False
+  on_target: nothing
+  max_episode_steps: 64
+  observation_type: MAPF
+  collision_system: soft
+  seed: 0
+  num_agents:
+    grid_search: [2, 4]
+  map_name:
+    grid_search: [smoke-open-8]
+
+algorithms:
+  LC-MAPF:
+    name: LC-MAPF
+    parallel_backend: balanced_dask
+    num_process: 1
+    path_to_weights: weights/ckpt.pt
+
+results_views:
+  TabularView1:
+    type: tabular
+    drop_keys: [seed, map_name]
+    print_results: True

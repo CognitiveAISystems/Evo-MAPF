@@ -1,0 +1,45 @@
+{
+  "name": "evo-mapf-project-page",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run data:episodes && tsc -b && vite build && npm run check:portable",
+    "check:portable": "node scripts/check_build_portability.mjs",
+    "data:episodes": "python3 scripts/validate_episode_bundle.py",
+    "lint": "eslint .",
+    "typecheck": "tsc -b --pretty false",
+    "preview": "vite preview",
+    "test:visual": "playwright test",
+    "test:deployment": "node scripts/check_deployment_runtime.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.8",
+    "@types/plotly.js": "^3.0.13",
+    "@types/react-plotly.js": "^2.6.4",
+    "fflate": "^0.8.2",
+    "lucide-react": "^0.468.0",
+    "plotly.js-basic-dist-min": "^4.0.0",
+    "prism-react-renderer": "^2.4.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-plotly.js": "^4.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@playwright/test": "^1.57.0",
+    "@tailwindcss/vite": "^4.1.18",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.17.0",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.16",
+    "globals": "^15.14.0",
+    "tailwindcss": "^4.1.18",
+    "typescript": "~5.7.2",
+    "typescript-eslint": "^8.18.2",
+    "vite": "^6.0.5"
+  }
+}

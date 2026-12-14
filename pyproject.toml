@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evo-mapf"
+version = "1.0.0"
+description = "Self-contained code for LLM-guided LC-MAPF scenario evolution"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "cloudpickle>=3.1.0",
+  "colorlog>=6.9.0",
+  "cppimport>=22.8.2",
+  "dask[distributed]>=2025.11.0",
+  "huggingface-hub>=1.1.7",
+  "loguru>=0.7.3",
+  "map-generator-tools",
+  "matplotlib>=3.10.0",
+  "networkx>=3.2,<3.4",
+  "numpy>=2.0.0",
+  "openai>=1.0.0",
+  "pandas>=2.2.0",
+  "pogema",
+  "pogema-toolbox",
+  "psutil>=5.9.0",
+  "pyarrow>=22.0.0",
+  "pybind11>=2.13.1",
+  "pydantic>=2.0.0",
+  "pyyaml>=6.0.3",
+  "seaborn>=0.13.0",
+  "skydiscover",
+  "tabulate>=0.9.0",
+  "tensorboard>=2.20.0",
+  "tensorboardx>=2.6.0",
+  "threadpoolctl>=3.5.0",
+  "torch==2.9.1",
+  "tqdm>=4.67.1",
+  "typing-extensions>=4.12.0",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0.0",
+  "pytest-asyncio>=0.24.0",
+]
+
+[tool.uv.sources]
+map-generator-tools = { workspace = true }
+skydiscover = { workspace = true }
+pogema = { git = "https://github.com/Cognitive-AI-Systems/pogema.git", rev = "86c1352e3d27240f84083e7644c016ccc19f4517" }
+pogema-toolbox = { git = "https://github.com/Cognitive-AI-Systems/pogema-toolbox.git", rev = "2bbe777ea74675d75cef9c4c689457dce47ec3bb" }
+
+[tool.uv]
+environments = ["sys_platform == 'linux'"]
+override-dependencies = [
+  "httpx>=0.28.1",
+  "pogema @ git+https://github.com/Cognitive-AI-Systems/pogema.git@86c1352e3d27240f84083e7644c016ccc19f4517",
+]
+
+[tool.uv.workspace]
+members = ["map_generator_tools", "skydiscover"]
+
+[tool.setuptools]
+packages = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = [
+  "gpu: requires a CUDA GPU",
+  "integration: runs an end-to-end subsystem",
+]

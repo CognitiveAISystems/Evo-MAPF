@@ -1,0 +1,17 @@
+{
+  "selections": {
+    "dense_maze": {
+      "density_max": 0.76,
+      "density_min": 0.46
+    },
+    "dense_room": {
+      "density_max": 0.24,
+      "density_min": 0.24
+    },
+    "sparse_maze": {
+      "density_max": 0.13,
+      "density_min": 0.1
+    }
+  },
+  "source_commit": "f664ae816c7f926606c2b22eef2cb8d92878acf3"
+}

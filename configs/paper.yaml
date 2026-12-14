@@ -1,0 +1,98 @@
+experiment:
+  name: evomapf-lc-mapf-paper
+  runs_root: runs
+  initial_checkpoint: weights/lc_mapf.pt
+
+search:
+  evaluator: problems/evomapf/skydiscover/evaluate.py
+  config: configs/skydiscover_paper.yaml
+  initial_programs_dir: problems/evomapf/initial_programs
+  initial_program_files:
+    - cellular_automata_caves.py
+    - concentric_rings.py
+    - corridors_rooms.py
+    - deformable_warehouse.py
+    - diagonal_lattice.py
+    - fractal_maze.py
+    - house_generator.py
+    - lattice_rooms.py
+    - maze_generator.py
+    - maze_with_plazas.py
+    - nested_districts.py
+    - perlin_islands.py
+    - random_generator.py
+    - river_crossings.py
+    - voronoi_territories.py
+    - warehouse_generator.py
+    - worm_tunnels.py
+  iterations: 150
+  checkpoint_interval: 5
+
+resources:
+  validation_gpu: 0
+  training_gpus: [0, 1, 2, 3]
+  validation_poll_seconds: 5
+  training_poll_seconds: 5
+  done_poll_seconds: 5
+  startup_timeout_seconds: 120
+  shutdown_timeout_seconds: 300
+
+data:
+  base_datasets:
+    mazes: data/mazes
+    house: data/house
+    random: data/random
+
+runtime:
+  validation:
+    size_start: 24
+    size_end: 33
+    size_step: 2
+    num_map_seeds: 20
+    num_scenario_seeds: 2
+    lacam_workers: 48
+  thresholds:
+    connectivity: 0.1
+    lacam_success: 0.5
+    adversarial_gap: 0.3
+  training:
+    finetune_steps: 20000
+    eval_interval: 1000
+    ckpt_every_n_eval: 1
+    reset_optimizer_state: true
+    learning_rate: 0.0003
+    min_lr: 0.00003
+    kl_weight: 0.1
+    kl_temperature: 1.0
+    kl_mask_invalid_targets: true
+    freeze_policy: none
+    lora_enabled: false
+    data_mode: base_candidate
+    batch_sizes: [8, 4, 4, 16]
+    enforce_total_batch_size: 32
+    checkpoint_selection:
+      enabled: true
+      stride_steps: 2000
+      include_final: true
+      benchmark_all_checkpoints: false
+      metric: avg_soc
+      mode: min
+      timeout_seconds: 7200
+  dataset_generation:
+    gt_data_per_file: 205
+    gt_total_files: 10
+    gt_num_agents: 32
+    gt_workers: 10
+    gt_max_retry: 5
+    dataset_samples_per_file: 8192
+    dataset_workers: 10
+  benchmark:
+    base_path: eval_configs
+    folders: [04-movingai, 07-warehouse]
+    devices: auto
+    workers_per_device: 1
+  lc_mapf:
+    use_cs_pibt: false
+  waits:
+    train_benchmark_wait_step: 600
+    train_benchmark_timeout: 86400

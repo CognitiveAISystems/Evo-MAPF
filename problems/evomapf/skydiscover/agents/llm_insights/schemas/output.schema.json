@@ -1,0 +1,25 @@
+{
+  "type": "object",
+  "required": ["insights"],
+  "properties": {
+    "insights": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["type", "tag", "severity", "insight"],
+        "properties": {
+          "type": {"type": "string"},
+          "tag": {
+            "type": "string",
+            "enum": ["beneficial", "harmful", "fragile", "rigid", "neutral"]
+          },
+          "severity": {"type": "string", "enum": ["low", "medium", "high"]},
+          "insight": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

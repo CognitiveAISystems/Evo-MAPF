@@ -1,0 +1,34 @@
+name: lineage_insights
+version: 1
+enabled: true
+mode: one_call_structured
+trigger: after_parent_child_linked
+required_inputs:
+  - parent_program
+  - parent_metrics
+  - child_program
+  - child_metrics
+  - code_diff
+optional_inputs:
+  - child_artifacts
+  - parent_artifacts
+  - evaluation_error
+output_key: lineage_insights
+show_to:
+  - generator
+limits:
+  max_output_items: 5
+  max_prompt_chars: 24000
+  max_output_chars: 3000
+failure_policy: warn_and_continue
+prompt_backend: evomapf_lineage
+structured_output_backend: auto
+schema_retries: 1
+openrouter_require_parameters: true
+openrouter_structured_output_sampling: omit
+persist_raw_response_excerpt: true
+prompts:
+  system: prompts/system.txt
+  user: prompts/user.txt
+schemas:
+  output: schemas/output.schema.json

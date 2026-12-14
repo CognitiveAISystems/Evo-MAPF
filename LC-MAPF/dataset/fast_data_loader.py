@@ -1,0 +1,150 @@
+import glob
+import os
+import random
+import time
+
+import numpy as np
+import pyarrow as pa
+import torch
+
+from loguru import logger
+from torch.utils.data import Dataset
+
+
+class MapfArrowDataset(torch.utils.data.Dataset):
+    def __init__(self, folder_path, device, batch_size):
+        self.all_data_files = self.file_paths = sorted(glob.glob(os.path.join(folder_path, "*.arrow")))
+        self.folder_name = os.path.basename(folder_path.rstrip('/'))
+        self.device = device
+        self.batch_size = batch_size
+        self.dtype = torch.int8
+
+        # Progress tracking
+        self.samples_processed = 0
+        self.files_processed = 0
+        self.epoch = 0
+
+        ddp_rank = os.environ.get("RANK")
+        ddp_world_size = os.environ.get("WORLD_SIZE")
+        # Divide files among DDP workers for training
+
+        if not self.all_data_files:
+            raise FileNotFoundError(f"No '.arrow' files found in the provided path: '{folder_path}'")
+
+        if ddp_rank is not None and ddp_world_size is not None:
+            ddp_rank, ddp_world_size = int(ddp_rank), int(ddp_world_size)
+            sharded_file_paths = self.all_data_files[ddp_rank::ddp_world_size]
+            if sharded_file_paths:
+                self.file_paths = sharded_file_paths
+            else:
+                logger.warning(
+                    f"Dataset '{folder_path}' has {len(self.all_data_files)} file(s), fewer than "
+                    f"WORLD_SIZE={ddp_world_size}; rank {ddp_rank} will read the full file list."
+                )
+            logger.info(
+                f"DDP dataset shard for '{folder_path}': rank {ddp_rank}/{ddp_world_size}, "
+                f"{len(self.file_paths)}/{len(self.all_data_files)} file(s)"
+            )
+
+        # pre-allocate memory for the input and target tensors (same file size)
+        sample_input_tensors, sample_target_tensors, sample_agents_in_obs = self._get_data_from_file(self.file_paths[0])
+        self.input_tensors = torch.empty(sample_input_tensors.shape, dtype=self.dtype, device=self.device)
+        self.target_tensors = torch.full(sample_target_tensors.shape, -1, dtype=self.dtype, device=self.device)
+        self.agents_in_obs = torch.empty(sample_agents_in_obs.shape, dtype=self.dtype, device=self.device)
+
+        logger.info(
+            f"Single file tensor size: {self.input_tensors.numel() * self.input_tensors.element_size() / 1e9:.4f} GB")
+
+    @staticmethod
+    def _get_data_from_file(file_path, shuffle_data=True):
+        with pa.memory_map(file_path) as source:
+            table = pa.ipc.open_file(source).read_all()
+            input_tensors_raw = table["input_tensors"].to_numpy(zero_copy_only=False)
+            gt_actions_raw = table["gt_actions"].to_numpy(zero_copy_only=False)
+            agents_in_obs_raw = table["agents_in_obs"].to_numpy(zero_copy_only=False)
+
+        input_tensors = np.array([[np.array(inner, dtype=np.int8) for inner in batch] for batch in input_tensors_raw],
+                                 dtype=np.int8)
+        # gt_actions_raw structure from pyarrow: [timestep][agent][10 actions]
+        # Extract only the first action (a0) from each agent at each timestep
+        # Result: [timestep, agent] = [B, C] - matches model expectation for target_actions
+        gt_actions = np.array([[agent_action_tuple[0] if isinstance(agent_action_tuple, (list, np.ndarray)) and len(agent_action_tuple) > 0 
+                                else agent_action_tuple 
+                                for agent_action_tuple in timestep_actions] 
+                               for timestep_actions in gt_actions_raw], dtype=np.int8)
+        agents_in_obs = np.array([[np.array(o, dtype=np.int8) for o in obs] for obs in agents_in_obs_raw],
+                                 dtype=np.int8)
+        
+        # Verify shapes match: input_tensors should be [B, C, T], gt_actions should be [B, C]
+        if input_tensors.shape[:2] != gt_actions.shape:
+            logger.error(f"Shape mismatch: input_tensors shape {input_tensors.shape[:2]} (first 2 dims) != gt_actions shape {gt_actions.shape}")
+            # Truncate to match
+            min_B = min(input_tensors.shape[0], gt_actions.shape[0])
+            min_C = min(input_tensors.shape[1], gt_actions.shape[1])
+            input_tensors = input_tensors[:min_B, :min_C]
+            gt_actions = gt_actions[:min_B, :min_C]
+            agents_in_obs = agents_in_obs[:min_B, :min_C]
+
+        # shuffle data within the current file
+        if shuffle_data:
+            indices = np.random.permutation(len(input_tensors))
+            input_tensors = input_tensors[indices]
+            gt_actions = gt_actions[indices]
+            agents_in_obs = agents_in_obs[indices]
+
+        return input_tensors, gt_actions, agents_in_obs
+
+    def load_and_transfer_data_file(self, filename):
+        start_time = time.monotonic()
+
+        input_tensors, gt_actions, agents_in_obs = self._get_data_from_file(filename)
+
+        self.input_tensors.copy_(torch.tensor(input_tensors, dtype=self.dtype), non_blocking=True)
+        self.target_tensors.copy_(torch.tensor(gt_actions, dtype=self.dtype), non_blocking=True)
+        self.agents_in_obs.copy_(torch.tensor(agents_in_obs, dtype=self.dtype), non_blocking=True)
+
+        finish_time = time.monotonic() - start_time
+        logger.debug(f'Data from {filename} for {self.device} device prepared in ~{round(finish_time, 5)}s')
+
+    def __iter__(self):
+        while True:
+            self.samples_processed = 0
+            self.files_processed = 0
+            self.epoch += 1
+            for file_path in random.sample(self.file_paths, len(self.file_paths)):
+                self.load_and_transfer_data_file(file_path)
+                self.files_processed += 1
+                for i in range(0, len(self.input_tensors), self.batch_size):
+                    self.samples_processed += self.batch_size
+                    yield self.input_tensors[i:i + self.batch_size], self.target_tensors[
+                                                                     i:i + self.batch_size], self.agents_in_obs[
+                                                                                             i:i + self.batch_size]
+
+    def get_shard_size(self):
+        return len(self.input_tensors) * len(self.file_paths)
+
+    def get_full_dataset_size(self):
+        return len(self.input_tensors) * len(self.all_data_files)
+
+
+def main():
+    folder_path = "../dataset/train/mazes"
+    dataset = MapfArrowDataset(folder_path, device='cuda:0', batch_size=32)
+    data = iter(dataset)
+    x = 0
+    logger.info(dataset.get_full_dataset_size())
+    logger.info(dataset.get_shard_size())
+
+    while True:
+        x += 1
+        observations, actions, agent_chat_ids = next(data)
+        logger.info(str(observations.shape) + ' ' + str(actions.shape) + ' ' + str(agent_chat_ids.shape))
+        logger.info('Tokenized observation example:' + str(observations[0][0]))
+        logger.info('Action:' +str(actions[0][0]))
+        logger.info('Chat ids:' + str(agent_chat_ids[0][0]))
+        exit(0)
+
+
+if __name__ == "__main__":
+    main()
+

@@ -1,0 +1,126 @@
+#method.method-section {
+  padding-block: 28px 32px;
+}
+
+.method-summary {
+  margin-top: 10px;
+}
+
+.method-figure {
+  width: min(100%, 960px);
+  margin: 16px auto 0;
+}
+
+.method-figure-full {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--grid);
+  border-radius: 10px;
+  background: var(--paper);
+}
+
+.method-figure-panels {
+  display: none;
+}
+
+@media (width < 640px) {
+  .method-figure-full {
+    display: none;
+  }
+
+  .method-figure-panels {
+    display: grid;
+    justify-items: center;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .method-figure-panels > li {
+    width: min(100%, 240px);
+  }
+
+  .method-figure-panels > li:nth-child(4) {
+    width: min(100%, 400px);
+  }
+
+  .method-figure-panels > li:nth-child(5) {
+    width: min(100%, 286px);
+  }
+
+  .method-figure-crop {
+    position: relative;
+    overflow: hidden;
+    background: var(--paper);
+  }
+
+  .method-figure-crop img {
+    position: absolute;
+    max-width: none;
+    height: auto;
+  }
+}
+
+@media (480px <= width < 640px) {
+  .method-figure-panels {
+    grid-template-columns: repeat(2, minmax(0, 240px));
+    justify-content: center;
+  }
+
+  .method-figure-panels > li:nth-child(n + 3) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media print {
+  .method-figure-full { display: block; }
+  .method-figure-panels { display: none; }
+  .method-figure { break-inside: avoid; }
+}
+
+.method-guide {
+  display: grid;
+  align-items: center;
+  min-height: 2.9em;
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.method-overview { position: relative; }
+.method-overview :is(button, svg) { position: absolute; }
+.method-overview svg {
+  inset: 0;
+  width: 100%;
+  pointer-events: none;
+  stroke-width: 3;
+  stroke: var(--purple);
+  fill: none;
+}
+.method-overview button, .method-figure-crop {
+  display: block;
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  padding: 0;
+}
+.method-figure button[data-active="true"] {
+  outline: 2px solid var(--purple);
+  background: rgb(91 37 189 / 5%);
+}
+@media (width < 640px) {
+  .method-overview { display: none; }
+  .method-guide {
+    position: sticky;
+    top: var(--site-header-height);
+    z-index: 1;
+    min-height: calc(4.35em + 16px);
+    padding-block: 8px;
+    background: var(--paper);
+  }
+}
+@media print {
+  .method-guide, .method-overview :is(svg,button) { display: none; }
+}

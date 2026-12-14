@@ -1,0 +1,30 @@
+name: llm_insights
+version: 1
+enabled: true
+mode: one_call_structured
+trigger: after_candidate_evaluation
+required_inputs:
+  - child_program
+  - child_metrics
+optional_inputs:
+  - child_artifacts
+  - evaluation_error
+output_key: llm_insights
+show_to:
+  - generator
+limits:
+  max_output_items: 5
+  max_prompt_chars: 20000
+  max_output_chars: 3000
+failure_policy: warn_and_continue
+prompt_backend: evomapf_insights
+structured_output_backend: auto
+schema_retries: 1
+openrouter_require_parameters: true
+openrouter_structured_output_sampling: omit
+persist_raw_response_excerpt: true
+prompts:
+  system: prompts/system.txt
+  user: prompts/user.txt
+schemas:
+  output: schemas/output.schema.json

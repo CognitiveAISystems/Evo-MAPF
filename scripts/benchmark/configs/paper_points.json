@@ -1,0 +1,236 @@
+{
+  "families": {
+    "dense_maze": {
+      "omitted_agents": [
+        192,
+        224,
+        256
+      ],
+      "points": [
+        {
+          "episode_limit": 512,
+          "kind": "original",
+          "num_agents": 32
+        },
+        {
+          "episode_limit": 512,
+          "kind": "original",
+          "num_agents": 64
+        },
+        {
+          "episode_limit": 768,
+          "kind": "original",
+          "num_agents": 96
+        },
+        {
+          "episode_limit": 1280,
+          "kind": "original",
+          "num_agents": 128
+        },
+        {
+          "episode_limit": 2048,
+          "kind": "extension",
+          "num_agents": 160
+        }
+      ]
+    },
+    "dense_room": {
+      "omitted_agents": [],
+      "points": [
+        {
+          "episode_limit": 512,
+          "kind": "original",
+          "num_agents": 32
+        },
+        {
+          "episode_limit": 768,
+          "kind": "original",
+          "num_agents": 64
+        },
+        {
+          "episode_limit": 1280,
+          "kind": "original",
+          "num_agents": 96
+        },
+        {
+          "episode_limit": 1536,
+          "kind": "original",
+          "num_agents": 128
+        }
+      ]
+    },
+    "dense_warehouse": {
+      "omitted_agents": [
+        160,
+        192
+      ],
+      "points": [
+        {
+          "episode_limit": 512,
+          "kind": "original",
+          "num_agents": 32
+        },
+        {
+          "episode_limit": 512,
+          "kind": "original",
+          "num_agents": 64
+        },
+        {
+          "episode_limit": 1024,
+          "kind": "original",
+          "num_agents": 96
+        },
+        {
+          "episode_limit": 2048,
+          "kind": "original",
+          "num_agents": 128
+        }
+      ]
+    },
+    "empty_room": {
+      "omitted_agents": [
+        256,
+        288,
+        320,
+        352,
+        384,
+        416
+      ],
+      "points": [
+        {
+          "episode_limit": 256,
+          "kind": "original",
+          "num_agents": 32
+        },
+        {
+          "episode_limit": 256,
+          "kind": "original",
+          "num_agents": 64
+        },
+        {
+          "episode_limit": 256,
+          "kind": "original",
+          "num_agents": 96
+        },
+        {
+          "episode_limit": 384,
+          "kind": "original",
+          "num_agents": 128
+        },
+        {
+          "episode_limit": 512,
+          "kind": "original",
+          "num_agents": 160
+        },
+        {
+          "episode_limit": 768,
+          "kind": "extension",
+          "num_agents": 192
+        },
+        {
+          "episode_limit": 1536,
+          "kind": "extension",
+          "num_agents": 224
+        }
+      ]
+    },
+    "ost003d": {
+      "omitted_agents": [
+        224,
+        320
+      ],
+      "points": [
+        {
+          "episode_limit": 1024,
+          "kind": "original",
+          "num_agents": 64
+        },
+        {
+          "episode_limit": 1024,
+          "kind": "original",
+          "num_agents": 96
+        },
+        {
+          "episode_limit": 1024,
+          "kind": "original",
+          "num_agents": 128
+        },
+        {
+          "episode_limit": 1024,
+          "kind": "original",
+          "num_agents": 160
+        },
+        {
+          "episode_limit": 1024,
+          "kind": "original",
+          "num_agents": 192
+        },
+        {
+          "episode_limit": 1024,
+          "kind": "extension",
+          "num_agents": 256
+        },
+        {
+          "episode_limit": 1280,
+          "kind": "extension",
+          "num_agents": 384
+        },
+        {
+          "episode_limit": 1280,
+          "kind": "extension",
+          "num_agents": 512
+        }
+      ]
+    },
+    "sparse_maze": {
+      "omitted_agents": [
+        256,
+        288,
+        320
+      ],
+      "points": [
+        {
+          "episode_limit": 256,
+          "kind": "original",
+          "num_agents": 32
+        },
+        {
+          "episode_limit": 256,
+          "kind": "original",
+          "num_agents": 64
+        },
+        {
+          "episode_limit": 256,
+          "kind": "original",
+          "num_agents": 96
+        },
+        {
+          "episode_limit": 384,
+          "kind": "original",
+          "num_agents": 128
+        },
+        {
+          "episode_limit": 512,
+          "kind": "original",
+          "num_agents": 160
+        },
+        {
+          "episode_limit": 768,
+          "kind": "extension",
+          "num_agents": 192
+        },
+        {
+          "episode_limit": 1024,
+          "kind": "extension",
+          "num_agents": 224
+        }
+      ]
+    }
+  },
+  "global_max_episode_steps": 2048,
+  "selected_indices": [
+    0,
+    32
+  ],
+  "suite_version": "hmagat_external_v1"
+}
