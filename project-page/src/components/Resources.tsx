@@ -2,11 +2,14 @@ import { useState } from 'react'
 import { ArrowUpRight, Copy } from 'lucide-react'
 import { siteContent } from '../content/siteContent'
 
-const citation = `@misc{evomapf2026,
+const citation = `@misc{pshenitsyn2026learninglearnscenarioevolution,
   title = {Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding},
+  author = {Artem Pshenitsyn and Anton Andreychuk and Konstantin Yakovlev and Aleksandr Panov and Alexey Skrynnik},
   year = {2026},
-  howpublished = {Submitted manuscript},
-  url = {${siteContent.repository}}
+  eprint = {2612.20811},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.LG},
+  url = {${siteContent.publication.url}}
 }`
 
 export function Resources() {
@@ -24,6 +27,7 @@ export function Resources() {
     <footer id="resources" className="site-footer">
       <div className="page-shell reading-column">
         <nav aria-label="Project resources">
+          <a href={siteContent.publication.url}>arXiv <ArrowUpRight /></a>
           <a href={siteContent.repository}>GitHub <ArrowUpRight /></a>
           <a href={siteContent.dataset}>Dataset <ArrowUpRight /></a>
           <a href={siteContent.repository + '/blob/main/weights/evomapf.pt'}>Model weights <ArrowUpRight /></a>

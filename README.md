@@ -3,8 +3,9 @@
 <p align="center"><strong>Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding</strong></p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.20811"><img src="https://img.shields.io/badge/arXiv-2612.20811-b31b1b?logo=arxiv&amp;logoColor=white" alt="arXiv:2612.20811"></a>
   <a href="https://cognitiveaisystems.github.io/Evo-MAPF/"><img src="https://img.shields.io/badge/Project%20Page-5B25BD" alt="Project Page"></a>
-  <a href="https://huggingface.co/datasets/Square596/Evo-MAPF"><img src="https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?logo=huggingface&amp;logoColor=FFD21E" alt="Hugging Face Dataset"></a>
+  <a href="https://huggingface.co/datasets/Square596/Evo-MAPF"><img src="https://img.shields.io/badge/Dataset-555555?logo=huggingface&amp;logoColor=FFD21E" alt="Dataset"></a>
   <a href="weights/evomapf.pt"><img src="https://img.shields.io/badge/Weights-EE4C2C?logo=pytorch&amp;logoColor=white" alt="Weights"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-007ec6" alt="MIT license"></a>
 </p>
@@ -67,11 +68,14 @@ To add a seed generator, put a Python file in `problems/evomapf/initial_programs
 ## Citation
 
 ```bibtex
-@misc{evomapf2026,
+@misc{pshenitsyn2026learninglearnscenarioevolution,
   title = {Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding},
+  author = {Artem Pshenitsyn and Anton Andreychuk and Konstantin Yakovlev and Aleksandr Panov and Alexey Skrynnik},
   year = {2026},
-  howpublished = {Submitted manuscript},
-  url = {https://github.com/CognitiveAISystems/Evo-MAPF}
+  eprint = {2612.20811},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.LG},
+  url = {https://arxiv.org/abs/2612.20811}
 }
 ```
 
