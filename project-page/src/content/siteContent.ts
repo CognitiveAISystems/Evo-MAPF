@@ -67,8 +67,7 @@ export const siteContent = {
   summary:
     'Evo-MAPF uses an LLM to evolve map generators. With 32-agent demonstrations, it improves coordination in teams of up to 512 agents without changing the policy architecture.',
   publication: {
-    status: 'forthcoming',
-    url: null as string | null,
+    url: 'https://arxiv.org/abs/2612.20811',
   },
   references: {
     primal: {

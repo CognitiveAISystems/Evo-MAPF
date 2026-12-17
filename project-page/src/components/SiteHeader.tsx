@@ -2,7 +2,6 @@ import { ChevronDown, Github } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { siteContent } from '../content/siteContent'
 import { publicUrl } from '../lib/publicUrl'
-import { PaperAction } from './PaperAction'
 
 const sections = [
   { label: 'Abstract', id: 'abstract' },
@@ -131,14 +130,22 @@ export function SiteHeader() {
         <a
           className="icon-link"
           href={siteContent.dataset}
-          aria-label="Hugging Face Dataset (opens in a new tab)"
+          aria-label="Dataset (opens in a new tab)"
           target="_blank"
           rel="noreferrer"
         >
           <img src={publicUrl('assets/brand/hugging-face.svg')} width="22" height="22" alt="" />
-          <span>Hugging Face Dataset</span>
+          <span>Dataset</span>
         </a>
-        <PaperAction className="icon-link" label="Paper" iconSize={15} />
+        <a
+          className="icon-link arxiv-link"
+          href={siteContent.publication.url}
+          aria-label="Evo-MAPF on arXiv (opens in a new tab)"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <img src={publicUrl('assets/brand/arxiv.svg')} width="50" height="23" alt="arXiv" />
+        </a>
       </div>
     </header>
   )
