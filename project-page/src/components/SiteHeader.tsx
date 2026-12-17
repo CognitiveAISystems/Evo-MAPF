@@ -1,4 +1,4 @@
-import { ChevronDown, Github } from 'lucide-react'
+import { ChevronDown, Github, Menu, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { siteContent } from '../content/siteContent'
 import { publicUrl } from '../lib/publicUrl'
@@ -95,36 +95,15 @@ export function SiteHeader() {
       <nav className="site-nav" aria-label="Primary navigation">
         {sectionLinks}
       </nav>
-      <div className="section-nav-menu" ref={sectionsRef}>
-        <button
-          ref={sectionsButtonRef}
-          type="button"
-          className="section-nav-toggle"
-          aria-expanded={sectionsOpen}
-          aria-controls="section-navigation-panel"
-          onClick={() => setSectionsOpen((open) => !open)}
-        >
-          <span>Sections</span>
-          <ChevronDown size={15} strokeWidth={1.9} aria-hidden="true" />
-        </button>
-        <nav
-          id="section-navigation-panel"
-          className="section-nav-popover"
-          aria-label="Section navigation"
-          hidden={!sectionsOpen}
-        >
-          {sectionLinks}
-        </nav>
-      </div>
-      <div className="header-actions">
+      <nav className="header-actions" aria-label="Research resources">
         <a
-          className="icon-link"
+          className="icon-link github-link"
           href={siteContent.repository}
           aria-label="Evo-MAPF on GitHub (opens in a new tab)"
           target="_blank"
           rel="noreferrer"
         >
-          <Github size={16} strokeWidth={1.8} aria-hidden="true" />
+          <Github size={17} strokeWidth={1.8} aria-hidden="true" />
           <span>GitHub</span>
         </a>
         <a
@@ -146,6 +125,31 @@ export function SiteHeader() {
         >
           <img src={publicUrl('assets/brand/arxiv.svg')} width="50" height="23" alt="arXiv" />
         </a>
+      </nav>
+      <div className="section-nav-menu" ref={sectionsRef}>
+        <button
+          ref={sectionsButtonRef}
+          type="button"
+          className="section-nav-toggle"
+          aria-label="Sections"
+          aria-expanded={sectionsOpen}
+          aria-controls="section-navigation-panel"
+          onClick={() => setSectionsOpen((open) => !open)}
+        >
+          <span>Sections</span>
+          <ChevronDown className="section-chevron" size={15} aria-hidden="true" />
+          {sectionsOpen
+            ? <X className="section-icon" size={21} aria-hidden="true" />
+            : <Menu className="section-icon" size={21} aria-hidden="true" />}
+        </button>
+        <nav
+          id="section-navigation-panel"
+          className="section-nav-popover"
+          aria-label="Section navigation"
+          hidden={!sectionsOpen}
+        >
+          {sectionLinks}
+        </nav>
       </div>
     </header>
   )

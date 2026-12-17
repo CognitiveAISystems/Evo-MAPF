@@ -8,7 +8,7 @@
   --purple: #5b25bd;
   --purple-soft: #efe8fb;
   --lavender-glow: #eae0fb;
-  --site-header-height: 62px;
+  --site-header-height: 68px;
   --anchor-offset: calc(var(--site-header-height) + 16px);
   --shell: 1180px;
   --reading: 760px;
@@ -25,53 +25,6 @@ main[id],
 main > section[id],
 #policy-evidence {
   scroll-margin-top: var(--anchor-offset);
-}
-
-.site-header {
-  grid-template-columns: 1fr auto minmax(max-content, 1fr);
-  column-gap: 12px;
-  min-height: var(--site-header-height);
-  background: color-mix(in srgb, var(--surface) 96%, transparent);
-  border-bottom-color: var(--grid);
-}
-
-.wordmark {
-  gap: 8px;
-  min-height: 44px;
-  font-size: 14px;
-  font-weight: 700;
-  white-space: nowrap;
-}
-
-.wordmark-wizard {
-  flex: none;
-  object-fit: contain;
-}
-
-.site-nav {
-  gap: clamp(7px, 1.15vw, 20px);
-  font-size: 13px;
-  font-weight: 600;
-}
-
-.site-nav a {
-  display: grid;
-  min-height: 42px;
-  align-items: center;
-  padding-inline: 7px;
-  border-radius: 6px;
-}
-
-.site-nav a[aria-current],
-.section-nav-popover a[aria-current] {
-  background: var(--purple-soft);
-  color: var(--purple);
-  box-shadow: inset 0 -2px var(--purple);
-}
-
-.section-nav-toggle,
-.header-actions .icon-link {
-  min-height: 40px;
 }
 
 .skip-link {
@@ -357,56 +310,9 @@ body:has(.research-hero-evidence[data-fullscreen="true"]) {
   text-wrap: balance;
 }
 
-@media (min-width: 1041px) {
-  .site-header .site-nav {
-    display: flex;
-  }
-
-  .site-header .section-nav-menu {
-    display: none;
-  }
-}
-
-@media (max-width: 1040px) {
-  .site-header .site-nav {
-    display: none;
-  }
-
-  .site-header .section-nav-menu {
-    display: block;
-  }
-
-}
-
 @media (max-width: 760px) {
   :root {
-    --site-header-height: 56px;
-  }
-
-  .site-header {
-    grid-template-columns: auto 1fr auto;
-    column-gap: 8px;
-    padding-inline: 10px;
-  }
-
-  .wordmark {
-    gap: 3px;
-    font-size: 12px;
-  }
-
-  .wordmark-wizard {
-    width: 32px;
-    height: 32px;
-  }
-
-  .site-header .section-nav-toggle,
-  .header-actions .icon-link {
-    gap: 5px;
-    padding-inline: 8px;
-  }
-
-  .header-actions .arxiv-link {
-    padding-inline: 4px;
+    --site-header-height: 60px;
   }
 
   .research-hero-layout {
@@ -460,11 +366,6 @@ body:has(.research-hero-evidence[data-fullscreen="true"]) {
   }
 }
 
-@media (max-width: 375px) {
-  .wordmark span { display: none; }
-}
-
-.header-actions a:hover { color: var(--purple); border-color: var(--purple); }
 #abstract, #motivation { padding-block: 32px; }
 .reading-disclosure { margin-top: 10px; }
 .reading-disclosure > summary {
